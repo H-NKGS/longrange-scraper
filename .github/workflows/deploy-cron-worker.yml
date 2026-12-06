@@ -1,0 +1,51 @@
+name: Deploy Cron Worker (lr-quota-cron)
+
+# cron-worker/ 의 Cloudflare Worker 배포.
+# 이 Worker가 10분마다 scrape-quota.yml 을 workflow_dispatch 한다.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cron-worker/**'
+      - '.github/workflows/deploy-cron-worker.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cron-worker
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # cron-worker 전용 의존성(wrangler)만 설치한다. 루트 package.json(puppeteer 등)은 건드리지 않는다.
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: cron-worker/package-lock.json
+
+      - name: Install wrangler (cron-worker only)
+        working-directory: cron-worker
+        run: npm ci --no-audit --no-fund
+
+      # wranglerVersion 을 cron-worker/package.json 과 같게 맞춰야
+      # wrangler-action 이 설치된 것을 그대로 쓰고 자체 설치(npm i)를 건너뛴다.
+      - name: Deploy to Cloudflare Workers
+        uses: cloudflare/wrangler-action@v3
+        with:
+          wranglerVersion: '4.171.0'
+          workingDirectory: cron-worker
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          secrets: |
+            GH_DISPATCH_TOKEN
+        env:
+          GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}

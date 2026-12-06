@@ -1,0 +1,10 @@
+# lr-quota-cron: scrape-quota.yml 을 10분마다 workflow_dispatch 하는 Cloudflare Worker
+# 배포는 .github/workflows/deploy-cron-worker.yml 이 담당한다.
+# 비밀값 GH_DISPATCH_TOKEN 은 배포 시 wrangler-action 이 Worker secret 으로 등록한다.
+name = "lr-quota-cron"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+[triggers]
+crons = ["*/10 * * * *"]
