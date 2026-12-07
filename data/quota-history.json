@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "lastUpdated": "2026. 12. 7. PM 3:21:20 KST",
+  "lastUpdated": "2026. 12. 7. PM 3:31:29 KST",
   "regions": {
     "1100": {
       "name": "서울특별시",
@@ -1412160,11 +1412160,11 @@
             "general": 87
           },
           "registered": {
-            "total": 1628,
+            "total": 1626,
             "priority": 480,
             "corporate": 29,
             "taxi": 135,
-            "general": 984
+            "general": 982
           },
           "delivered": {
             "total": 1238,
@@ -1412173,7 +1412173,7 @@
             "taxi": 104,
             "general": 734
           },
-          "selected": 1628,
+          "selected": 1626,
           "selectedRemaining": 0
         }
       },
@@ -1413143,7 +1413143,7 @@
             "priority": 0,
             "corporate": 0,
             "taxi": 19,
-            "general": 439
+            "general": 438
           },
           "registered": {
             "total": 1692,
@@ -1413153,11 +1413153,11 @@
             "general": 1033
           },
           "delivered": {
-            "total": 1612,
+            "total": 1613,
             "priority": 541,
             "corporate": 26,
             "taxi": 54,
-            "general": 991
+            "general": 992
           },
           "selected": 1672,
           "selectedRemaining": 0
@@ -1413554,20 +1413554,20 @@
             "general": 28925
           },
           "registered": {
-            "total": 71060,
+            "total": 71059,
             "priority": 37,
-            "corporate": 68468,
+            "corporate": 68467,
             "taxi": 1104,
             "general": 1451
           },
           "delivered": {
-            "total": 58949,
+            "total": 58950,
             "priority": 24,
-            "corporate": 57059,
+            "corporate": 57060,
             "taxi": 791,
             "general": 1075
           },
-          "selected": 62911,
+          "selected": 62910,
           "selectedRemaining": 0
         }
       },
