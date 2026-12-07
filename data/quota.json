@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T08:41:21.769Z",
+  "timestamp": "2026-12-07T08:51:24.312Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -957,8 +957,8 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 746,
-          "selected_total": 1075,
-          "selectedRemaining_total": 370,
+          "selected_total": 1074,
+          "selectedRemaining_total": 371,
           "note": "★ 2026년 하반기 전기자동차(승용) 보급사업 신청 마감 : 2026.11.04&#xa; ★ 전기자동차 승용 물량 취소시 1131번부터 자격부여&#xa; &#xa; ■ 2026년 하반기 전기자동차(승용) 보급사업 공고 ■&#xa;   1. 신청기간 : 2026. 11. 4. 09:00 ~ 2026. 12. 11. 18:00 (예산 소진 시 조기마감)&#xa;          - 신청일 3일(주말 제외)전부터 임시저장 가능(승용 10월30일 부터)&#xa;   2. 보급대수 : 369대(일반 369대)&#xa;   3. 신청대상 :  전기자동차 신청 전일까지 1개월 이상 거주한  양주시에 주소를 둔 만 18세 이상 개인 &#xa;                        대표자가 양주시에 주소를 둔 개인사업자&#xa;                        양주시 내 사업장(본사, 자사 등) 이 위치한 법인"
         },
         {
@@ -3126,11 +3126,11 @@
           "quota_corporate": 1,
           "quota_taxi": 1,
           "quota_general": 109,
-          "registered_total": 226,
+          "registered_total": 225,
           "registered_priority": 39,
           "registered_corporate": 9,
           "registered_taxi": 1,
-          "registered_general": 177,
+          "registered_general": 176,
           "delivered_total": 94,
           "delivered_priority": 13,
           "delivered_corporate": 5,
@@ -3141,8 +3141,8 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 34,
-          "selected_total": 95,
-          "selectedRemaining_total": 25,
+          "selected_total": 94,
+          "selectedRemaining_total": 26,
           "note": "*접수물량이 공고물량을 초과할 시, 초과당일 18:00에 접수마감 예정입니다.&#xa; *2026. 12. 18.(금)까지 지급신청 하시기 바라며 12. 18.이후 지급신청 불가합니다.&#xa; *신청서 내 모든 서명은 일치해야 하며 서명이 불일치 및 식별 불가한 경우 신청이 반려됩니다.&#xa; *지원가능확인요청 후 제출 서류 등 최초 지원신청사항의 변경사항이 발생할 시 대상자 선정이 취소됩니다.&#xa; * 재지원제한 기간내 지원은 1세대당 1대로 제한됩니다."
         },
         {
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-07T08:41:21.725Z"
+      "timestamp": "2026-12-07T08:51:24.257Z"
     }
   ]
 }
