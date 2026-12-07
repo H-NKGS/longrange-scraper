@@ -1,0 +1,32 @@
+name: Test
+
+# 봇이 10분마다 data/ 만 커밋한다 — 데이터만 바뀐 push 에는 돌지 않는다.
+on:
+  pull_request:
+    paths-ignore:
+      - 'data/**'
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - run: npm ci
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: 'true'
+      - run: npm test
