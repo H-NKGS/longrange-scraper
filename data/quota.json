@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T04:21:18.528Z",
+  "timestamp": "2026-12-07T04:31:24.872Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -957,8 +957,8 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 746,
-          "selected_total": 1060,
-          "selectedRemaining_total": 385,
+          "selected_total": 1063,
+          "selectedRemaining_total": 382,
           "note": "★ 2026년 하반기 전기자동차(승용) 보급사업 신청 마감 : 2026.11.04&#xa; ★ 전기자동차 승용 물량 취소시 1131번부터 자격부여&#xa; &#xa; ■ 2026년 하반기 전기자동차(승용) 보급사업 공고 ■&#xa;   1. 신청기간 : 2026. 11. 4. 09:00 ~ 2026. 12. 11. 18:00 (예산 소진 시 조기마감)&#xa;          - 신청일 3일(주말 제외)전부터 임시저장 가능(승용 10월30일 부터)&#xa;   2. 보급대수 : 369대(일반 369대)&#xa;   3. 신청대상 :  전기자동차 신청 전일까지 1개월 이상 거주한  양주시에 주소를 둔 만 18세 이상 개인 &#xa;                        대표자가 양주시에 주소를 둔 개인사업자&#xa;                        양주시 내 사업장(본사, 자사 등) 이 위치한 법인"
         },
         {
@@ -4083,18 +4083,18 @@
           "registered_corporate": 81,
           "registered_taxi": 105,
           "registered_general": 1872,
-          "delivered_total": 2441,
+          "delivered_total": 2442,
           "delivered_priority": 408,
           "delivered_corporate": 80,
           "delivered_taxi": 105,
-          "delivered_general": 1848,
-          "remaining_total": 54,
+          "delivered_general": 1849,
+          "remaining_total": 53,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 3,
-          "remaining_general": 414,
-          "selected_total": 2465,
-          "selectedRemaining_total": 30,
+          "remaining_general": 413,
+          "selected_total": 2467,
+          "selectedRemaining_total": 28,
           "note": "★★★★ 마감 ★★★★&#xa; 2026년 전기승용차 보급사업 최종 마감되었습니다. 전기차에 관심 가져주시고 수고해주신 모든 분들 감사합니다. &#xa; &#xa; ★★2026년도부터 차량 최초등록 이후 2년이내 김해시 외의 지역으로 매매시 회수요율에 따라 보조금(시비) 회수[최대 70%]되오니 유의하시기 바랍니다★★&#xa; ** 지급완료시까지 지원신청시 자격요건(추가보조금 포함)을 유지하셔야 보조금 지급이 가능합니다. **&#xa; &#xa; ** 현재 1인이 지급신청서류 검토하므로 다소 시간이 소요됩니다. 원활한 업무진행을 위해 가급적 문의 전화는 자제바랍니다. **&#xa; &#xa; &#xa; -------------------------------------------------------------------------------------&#xa; 1차 공고: 1/26 ~   접수: 1/28 ~4/6 &#xa; ★2026년 김해시 전기자동차(승용)보급사업 공고&#xa; - 지원대수 : 1000대&#xa; &#xa; 2차 공고: 5/11 ~   접수: 5/18 (당일 마감)&#xa; ★2026년 김해시 전기자동차(승용)보급사업(2차) 공고&#xa; - 지원대수 : 250대&#xa; &#xa; 3차 공고: 6/22 ~   접수: 7/2~8/6&#xa; ★2026년 김해시 전기자동차(승용)보급사업(3차) 공고&#xa; - 지원대수 : 750대&#xa; &#xa; 4차 공고: 8/31 ~   접수: 9/10~10/8&#xa; ★2026년 김해시 전기자동차(승용)보급사업(3차) 공고&#xa; - 지원대수 : 750대&#xa; &#xa; ★ 주의사항&#xa; 1. 출고기한이 만료된 기신청자는 지원신청서 재접수하여야 함&#xa; 2. 전기차 보조금 지원대상자로 선정되었으나, 보조금 지급 청구기간 미도래로 보조금 미청구시 출고물량으로 확인 안됨&#xa; 3. 잔여물량은 단순 참고용이며 실 잔여물량이 아님&#xa; 4. 보급대수는 보급여건 및 예산범위 내에서 변동될 수 있음"
         },
         {
@@ -4447,12 +4447,12 @@
           "registered_corporate": 6,
           "registered_taxi": 11,
           "registered_general": 139,
-          "delivered_total": 131,
-          "delivered_priority": 34,
+          "delivered_total": 132,
+          "delivered_priority": 35,
           "delivered_corporate": 5,
           "delivered_taxi": 8,
           "delivered_general": 84,
-          "remaining_total": 2,
+          "remaining_total": 1,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
@@ -4503,9 +4503,9 @@
           "registered_corporate": 68473,
           "registered_taxi": 1105,
           "registered_general": 1453,
-          "delivered_total": 58904,
+          "delivered_total": 58905,
           "delivered_priority": 24,
-          "delivered_corporate": 57014,
+          "delivered_corporate": 57015,
           "delivered_taxi": 791,
           "delivered_general": 1075,
           "remaining_total": 0,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-07T04:21:18.473Z"
+      "timestamp": "2026-12-07T04:31:24.812Z"
     }
   ]
 }
