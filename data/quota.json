@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:11:22.944Z",
+  "timestamp": "2026-12-08T00:21:21.985Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -4078,11 +4078,11 @@
           "quota_corporate": 0,
           "quota_taxi": 108,
           "quota_general": 2262,
-          "registered_total": 2467,
+          "registered_total": 2466,
           "registered_priority": 410,
           "registered_corporate": 81,
           "registered_taxi": 105,
-          "registered_general": 1871,
+          "registered_general": 1870,
           "delivered_total": 2442,
           "delivered_priority": 408,
           "delivered_corporate": 80,
@@ -4093,8 +4093,8 @@
           "remaining_corporate": 0,
           "remaining_taxi": 3,
           "remaining_general": 413,
-          "selected_total": 2467,
-          "selectedRemaining_total": 28,
+          "selected_total": 2466,
+          "selectedRemaining_total": 29,
           "note": "★★★★ 마감 ★★★★&#xa; 2026년 전기승용차 보급사업 최종 마감되었습니다. 전기차에 관심 가져주시고 수고해주신 모든 분들 감사합니다. &#xa; &#xa; ★★2026년도부터 차량 최초등록 이후 2년이내 김해시 외의 지역으로 매매시 회수요율에 따라 보조금(시비) 회수[최대 70%]되오니 유의하시기 바랍니다★★&#xa; ** 지급완료시까지 지원신청시 자격요건(추가보조금 포함)을 유지하셔야 보조금 지급이 가능합니다. **&#xa; &#xa; ** 현재 1인이 지급신청서류 검토하므로 다소 시간이 소요됩니다. 원활한 업무진행을 위해 가급적 문의 전화는 자제바랍니다. **&#xa; &#xa; &#xa; -------------------------------------------------------------------------------------&#xa; 1차 공고: 1/26 ~   접수: 1/28 ~4/6 &#xa; ★2026년 김해시 전기자동차(승용)보급사업 공고&#xa; - 지원대수 : 1000대&#xa; &#xa; 2차 공고: 5/11 ~   접수: 5/18 (당일 마감)&#xa; ★2026년 김해시 전기자동차(승용)보급사업(2차) 공고&#xa; - 지원대수 : 250대&#xa; &#xa; 3차 공고: 6/22 ~   접수: 7/2~8/6&#xa; ★2026년 김해시 전기자동차(승용)보급사업(3차) 공고&#xa; - 지원대수 : 750대&#xa; &#xa; 4차 공고: 8/31 ~   접수: 9/10~10/8&#xa; ★2026년 김해시 전기자동차(승용)보급사업(3차) 공고&#xa; - 지원대수 : 750대&#xa; &#xa; ★ 주의사항&#xa; 1. 출고기한이 만료된 기신청자는 지원신청서 재접수하여야 함&#xa; 2. 전기차 보조금 지원대상자로 선정되었으나, 보조금 지급 청구기간 미도래로 보조금 미청구시 출고물량으로 확인 안됨&#xa; 3. 잔여물량은 단순 참고용이며 실 잔여물량이 아님&#xa; 4. 보급대수는 보급여건 및 예산범위 내에서 변동될 수 있음"
         },
         {
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28925,
-          "selected_total": 62904,
+          "selected_total": 62901,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-08T00:11:22.892Z"
+      "timestamp": "2026-12-08T00:21:21.914Z"
     }
   ]
 }
