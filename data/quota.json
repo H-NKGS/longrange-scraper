@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T04:51:20.152Z",
+  "timestamp": "2026-12-09T05:01:32.202Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -3141,7 +3141,7 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 34,
-          "selected_total": 127,
+          "selected_total": 130,
           "selectedRemaining_total": 0,
           "note": "*접수물량이 공고물량을 초과하여 초과당일(26.12.07) 18:00에 접수마감 되었습니다.&#xa; *2026. 12. 18.(금)까지 지급신청 하시기 바라며 12. 18.이후 지급신청 불가합니다.&#xa; *신청서 내 모든 서명은 일치해야 하며 서명이 불일치 및 식별 불가한 경우 신청이 반려됩니다.&#xa; *지원가능확인요청 후 제출 서류 등 최초 지원신청사항의 변경사항이 발생할 시 대상자 선정이 취소됩니다.&#xa; * 재지원제한 기간내 지원은 1세대당 1대로 제한됩니다."
         },
@@ -3434,11 +3434,11 @@
           "quota_corporate": 0,
           "quota_taxi": 3,
           "quota_general": 985,
-          "registered_total": 1075,
+          "registered_total": 1074,
           "registered_priority": 338,
           "registered_corporate": 17,
           "registered_taxi": 22,
-          "registered_general": 698,
+          "registered_general": 697,
           "delivered_total": 1033,
           "delivered_priority": 328,
           "delivered_corporate": 17,
@@ -3449,7 +3449,7 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 318,
-          "selected_total": 1043,
+          "selected_total": 1042,
           "selectedRemaining_total": 0,
           "note": "※ 안동시 마감&#xa; &#xa; ◀왼쪽 잔여대수와 실제 잔여대수 다름"
         },
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28924,
-          "selected_total": 63247,
+          "selected_total": 63248,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T04:51:20.080Z"
+      "timestamp": "2026-12-09T05:01:32.170Z"
     }
   ]
 }
