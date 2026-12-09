@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "timestamp": "2026-12-09T13:31:23.685Z",
+  "timestamp": "2026-12-09T13:41:18.215Z",
   "total_regions": 161,
   "success_count": 161,
   "failed_count": 0,
@@ -734,9 +734,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -1021,7 +1021,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "부산",
@@ -1752,9 +1752,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -2039,7 +2039,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "대구",
@@ -2770,9 +2770,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -3025,7 +3025,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "인천",
@@ -3756,9 +3756,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -4019,7 +4019,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "광주",
@@ -4750,9 +4750,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -5037,7 +5037,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z",
+      "timestamp": "2026-12-09T13:41:18.215Z",
       "convLocalExceptions": {
         "테슬라코리아___Model Y premium L AWD": 640000
       }
@@ -5771,9 +5771,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -6034,7 +6034,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "울산",
@@ -6765,9 +6765,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -7044,7 +7044,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "세종",
@@ -7775,9 +7775,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -8062,7 +8062,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -8793,9 +8793,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1750000,
-          "total": 5950000
+          "total": 3850000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -9072,7 +9072,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -9803,9 +9803,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1330000,
-          "total": 5530000
+          "total": 3430000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -10066,7 +10066,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -10797,9 +10797,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1540000,
-          "total": 5740000
+          "total": 3640000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -11084,7 +11084,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -11815,9 +11815,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1780000,
-          "total": 5980000
+          "total": 3880000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -12070,7 +12070,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -12801,9 +12801,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -13088,7 +13088,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z",
+      "timestamp": "2026-12-09T13:41:18.215Z",
       "convLocalExceptions": {
         "테슬라코리아___Model Y Premium Long Range AWD (2027)": 640000
       }
@@ -13822,9 +13822,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2940000,
-          "total": 7140000
+          "total": 5040000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -14085,7 +14085,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -14816,9 +14816,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -15103,7 +15103,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -15834,9 +15834,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2350000,
-          "total": 6550000
+          "total": 4450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -16113,7 +16113,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -16844,9 +16844,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1680000,
-          "total": 5880000
+          "total": 3780000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -17131,7 +17131,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -17862,9 +17862,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1680000,
-          "total": 5880000
+          "total": 3780000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -18149,7 +18149,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -18864,9 +18864,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -19095,7 +19095,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -19826,9 +19826,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -20097,7 +20097,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -20828,9 +20828,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -21115,7 +21115,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -21846,9 +21846,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1960000,
-          "total": 6160000
+          "total": 4060000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -22133,7 +22133,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -22792,9 +22792,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1680000,
-          "total": 5880000
+          "total": 3780000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -23023,7 +23023,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -23738,9 +23738,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2030000,
-          "total": 6230000
+          "total": 4130000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -23969,7 +23969,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -24700,9 +24700,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -24947,7 +24947,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -25678,9 +25678,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -25965,7 +25965,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -26696,9 +26696,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1820000,
-          "total": 6020000
+          "total": 3920000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -26983,7 +26983,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -27714,9 +27714,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -28001,7 +28001,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -28732,9 +28732,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -29011,7 +29011,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -29742,9 +29742,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2520000,
-          "total": 6720000
+          "total": 4620000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -29997,7 +29997,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -30728,9 +30728,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1680000,
-          "total": 5880000
+          "total": 3780000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -30991,7 +30991,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -31722,9 +31722,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1400000,
-          "total": 5600000
+          "total": 3500000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -32009,7 +32009,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -32740,9 +32740,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -33011,7 +33011,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z",
+      "timestamp": "2026-12-09T13:41:18.215Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive SE": 850000
       }
@@ -33745,9 +33745,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1750000,
-          "total": 5950000
+          "total": 3850000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -34016,7 +34016,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -34731,9 +34731,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1680000,
-          "total": 5880000
+          "total": 3780000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -34962,7 +34962,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z",
+      "timestamp": "2026-12-09T13:41:18.215Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive": 1100000,
         "BMW___iX1 eDrive20(11HM)": 940000,
@@ -35698,9 +35698,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2890000,
-          "total": 7090000
+          "total": 4990000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -35953,7 +35953,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -36684,9 +36684,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 3990000,
-          "total": 8190000
+          "total": 6090000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -36955,7 +36955,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경기",
@@ -37614,9 +37614,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1400000,
-          "total": 5600000
+          "total": 3500000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -37845,7 +37845,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z",
+      "timestamp": "2026-12-09T13:41:18.215Z",
       "convLocalExceptions": {
         "BMW___iX1 eDrive20(11HM)": 780000,
         "BMW___iX2 eDrive20(71GN)": 790000
@@ -38508,9 +38508,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2800000,
-          "total": 7000000
+          "total": 4900000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -38739,7 +38739,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -39454,9 +39454,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -39685,7 +39685,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -40416,9 +40416,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -40663,7 +40663,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -41322,9 +41322,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -41553,7 +41553,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -42284,9 +42284,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -42539,7 +42539,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -43198,9 +43198,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1050000,
-          "total": 5250000
+          "total": 3150000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -43429,7 +43429,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -44160,9 +44160,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1050000,
-          "total": 5250000
+          "total": 3150000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -44431,7 +44431,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -45162,9 +45162,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -45449,7 +45449,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -46092,9 +46092,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -46307,7 +46307,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z",
+      "timestamp": "2026-12-09T13:41:18.215Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive": 1370000
       }
@@ -47041,9 +47041,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -47288,7 +47288,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -48003,9 +48003,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1050000,
-          "total": 5250000
+          "total": 3150000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -48234,7 +48234,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -48965,9 +48965,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -49252,7 +49252,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -49911,9 +49911,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -50142,7 +50142,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -50873,9 +50873,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -51120,7 +51120,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -51851,9 +51851,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -52114,7 +52114,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -52845,9 +52845,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -53132,7 +53132,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -53863,9 +53863,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -54134,7 +54134,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -54865,9 +54865,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -55120,7 +55120,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "강원",
@@ -55851,9 +55851,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1050000,
-          "total": 5250000
+          "total": 3150000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -56122,7 +56122,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -56853,9 +56853,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -57140,7 +57140,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -57871,9 +57871,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -58126,7 +58126,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -58785,9 +58785,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -59016,7 +59016,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -59747,9 +59747,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -60018,7 +60018,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -60749,9 +60749,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -61036,7 +61036,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -61767,9 +61767,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -62054,7 +62054,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -62785,9 +62785,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -63072,7 +63072,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -63803,9 +63803,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -64058,7 +64058,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -64789,9 +64789,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -65076,7 +65076,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -65791,9 +65791,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -66022,7 +66022,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -66681,9 +66681,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -66912,7 +66912,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -67627,9 +67627,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -67858,7 +67858,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -68517,9 +68517,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2170000,
-          "total": 6370000
+          "total": 4270000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -68748,7 +68748,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -69479,9 +69479,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -69750,7 +69750,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -70481,9 +70481,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -70736,7 +70736,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -71451,9 +71451,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -71682,7 +71682,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -72413,9 +72413,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -72676,7 +72676,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -73407,9 +73407,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -73678,7 +73678,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -74337,9 +74337,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -74568,7 +74568,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -75227,9 +75227,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -75458,7 +75458,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -76189,9 +76189,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -76444,7 +76444,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -77175,9 +77175,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -77462,7 +77462,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -78193,9 +78193,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2170000,
-          "total": 6370000
+          "total": 4270000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -78448,7 +78448,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -79107,9 +79107,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -79338,7 +79338,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -80069,9 +80069,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -80340,7 +80340,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -81071,9 +81071,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -81326,7 +81326,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -82057,9 +82057,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -82312,7 +82312,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -82971,9 +82971,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -83202,7 +83202,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -83933,9 +83933,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -84188,7 +84188,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -84919,9 +84919,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -85206,7 +85206,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -85937,9 +85937,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -86192,7 +86192,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -86851,9 +86851,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -87082,7 +87082,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -87813,9 +87813,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -88084,7 +88084,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -88727,9 +88727,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -88942,7 +88942,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -89673,9 +89673,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2280000,
-          "total": 6480000
+          "total": 4380000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -89944,7 +89944,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -90659,9 +90659,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -90890,7 +90890,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -91621,9 +91621,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -91876,7 +91876,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전북",
@@ -92607,9 +92607,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4560000,
-          "total": 8760000
+          "total": 6660000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -92862,7 +92862,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -93593,9 +93593,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2940000,
-          "total": 7140000
+          "total": 5040000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -93848,7 +93848,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -94579,9 +94579,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2940000,
-          "total": 7140000
+          "total": 5040000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -94866,7 +94866,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -95581,9 +95581,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2940000,
-          "total": 7140000
+          "total": 5040000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -95812,7 +95812,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -96543,9 +96543,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2940000,
-          "total": 7140000
+          "total": 5040000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -96798,7 +96798,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -97529,9 +97529,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -97792,7 +97792,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -98451,9 +98451,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 5600000,
-          "total": 9800000
+          "total": 7700000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -98682,7 +98682,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -99413,9 +99413,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2100000,
-          "total": 6300000
+          "total": 4200000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -99668,7 +99668,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -100383,9 +100383,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 5430000,
-          "total": 9630000
+          "total": 7530000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -100614,7 +100614,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -101273,9 +101273,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4900000,
-          "total": 9100000
+          "total": 7000000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -101504,7 +101504,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -102235,9 +102235,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 6300000,
-          "total": 10500000
+          "total": 8400000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -102498,7 +102498,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z",
+      "timestamp": "2026-12-09T13:41:18.215Z",
       "convLocalExceptions": {
         "기아___PV5 패신저 5인승(1-2-2) 롱레인지": 6870000,
         "기아___PV5 패신저 7인승(2-2-3) 롱레인지": 6820000,
@@ -103221,9 +103221,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -103452,7 +103452,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -104111,9 +104111,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 5600000,
-          "total": 9800000
+          "total": 7700000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -104342,7 +104342,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -105073,9 +105073,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 5600000,
-          "total": 9800000
+          "total": 7700000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -105344,7 +105344,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -106075,9 +106075,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 5700000,
-          "total": 9900000
+          "total": 7800000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -106338,7 +106338,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -107069,9 +107069,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 3690000,
-          "total": 7890000
+          "total": 5790000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -107356,7 +107356,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -108087,9 +108087,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2940000,
-          "total": 7140000
+          "total": 5040000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -108342,7 +108342,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -109001,9 +109001,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4900000,
-          "total": 9100000
+          "total": 7000000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -109232,7 +109232,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -109891,9 +109891,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 5040000,
-          "total": 9240000
+          "total": 7140000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -110122,7 +110122,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -110853,9 +110853,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -111108,7 +111108,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -111823,9 +111823,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 6300000,
-          "total": 10500000
+          "total": 8400000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -112054,7 +112054,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -112785,9 +112785,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 5700000,
-          "total": 9900000
+          "total": 7800000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -113056,7 +113056,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "전남",
@@ -113787,9 +113787,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 0,
-          "total": 4200000
+          "total": 2100000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -114042,7 +114042,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -114701,9 +114701,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -114932,7 +114932,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -115591,9 +115591,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -115822,7 +115822,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -116553,9 +116553,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -116808,7 +116808,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -117539,9 +117539,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -117826,7 +117826,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -118557,9 +118557,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -118812,7 +118812,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -119543,9 +119543,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -119830,7 +119830,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -120561,9 +120561,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -120848,7 +120848,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -121579,9 +121579,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -121842,7 +121842,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -122573,9 +122573,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -122860,7 +122860,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -123591,9 +123591,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -123862,7 +123862,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -124521,9 +124521,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -124752,7 +124752,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -125483,9 +125483,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -125746,7 +125746,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -126477,9 +126477,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -126764,7 +126764,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -127495,9 +127495,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -127758,7 +127758,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -128473,9 +128473,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -128704,7 +128704,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -129363,9 +129363,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -129594,7 +129594,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -130253,9 +130253,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -130484,7 +130484,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -131215,9 +131215,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -131502,7 +131502,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -132161,9 +132161,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -132392,7 +132392,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -133123,9 +133123,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -133394,7 +133394,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -134125,9 +134125,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4320000,
-          "total": 8520000
+          "total": 6420000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -134412,7 +134412,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경북",
@@ -135143,9 +135143,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 7930000,
-          "total": 12130000
+          "total": 10030000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -135430,7 +135430,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -136161,9 +136161,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -136424,7 +136424,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -137155,9 +137155,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -137426,7 +137426,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -138157,9 +138157,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 3990000,
-          "total": 8190000
+          "total": 6090000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -138444,7 +138444,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -139175,9 +139175,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1470000,
-          "total": 5670000
+          "total": 3570000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -139462,7 +139462,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -140193,9 +140193,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -140440,7 +140440,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -141171,9 +141171,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1680000,
-          "total": 5880000
+          "total": 3780000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -141426,7 +141426,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -142157,9 +142157,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1470000,
-          "total": 5670000
+          "total": 3570000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -142444,7 +142444,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -143175,9 +143175,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -143462,7 +143462,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -144193,9 +144193,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -144456,7 +144456,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -145187,9 +145187,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -145442,7 +145442,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -146101,9 +146101,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2940000,
-          "total": 7140000
+          "total": 5040000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -146332,7 +146332,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -147063,9 +147063,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -147350,7 +147350,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -148081,9 +148081,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -148352,7 +148352,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -149083,9 +149083,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -149370,7 +149370,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -150085,9 +150085,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1260000,
-          "total": 5460000
+          "total": 3360000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -150316,7 +150316,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -151047,9 +151047,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 1600000,
-          "total": 5800000
+          "total": 3700000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -151302,7 +151302,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -151961,9 +151961,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2600000,
-          "total": 6800000
+          "total": 4700000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -152192,7 +152192,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "경남",
@@ -152923,9 +152923,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 5130000,
-          "total": 9330000
+          "total": 7230000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -153210,7 +153210,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "제주",
@@ -153941,9 +153941,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 2890000,
-          "total": 7090000
+          "total": 4990000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -154220,7 +154220,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "공단",
@@ -154951,9 +154951,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 0,
-          "total": 4200000
+          "total": 2100000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -155198,7 +155198,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충북",
@@ -155929,9 +155929,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4200000,
-          "total": 8400000
+          "total": 6300000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -156216,7 +156216,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     },
     {
       "parentName": "충남",
@@ -156947,9 +156947,9 @@
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
           "model": "Model 3 Premium Long Range RWD",
-          "national": 4200000,
+          "national": 2100000,
           "local": 4350000,
-          "total": 8550000
+          "total": 6450000
         },
         "테슬라코리아___Model Y Premium RWD": {
           "type": "일반승용",
@@ -157234,7 +157234,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-09T13:31:23.685Z"
+      "timestamp": "2026-12-09T13:41:18.215Z"
     }
   ]
 }
