@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T07:31:19.723Z",
+  "timestamp": "2026-12-10T07:41:19.975Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -3579,16 +3579,16 @@
           "registered_corporate": 6,
           "registered_taxi": 4,
           "registered_general": 227,
-          "delivered_total": 284,
+          "delivered_total": 285,
           "delivered_priority": 86,
           "delivered_corporate": 5,
           "delivered_taxi": 4,
-          "delivered_general": 189,
-          "remaining_total": 18,
+          "delivered_general": 190,
+          "remaining_total": 17,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 11,
-          "remaining_general": 88,
+          "remaining_general": 87,
           "selected_total": 288,
           "selectedRemaining_total": 14,
           "note": "화물 이륜 승합마감&#xa; 승용 363번부터 시작입니다."
@@ -4498,14 +4498,14 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 70831,
+          "registered_total": 70827,
           "registered_priority": 38,
-          "registered_corporate": 68276,
-          "registered_taxi": 1090,
+          "registered_corporate": 68273,
+          "registered_taxi": 1089,
           "registered_general": 1427,
-          "delivered_total": 59904,
+          "delivered_total": 59903,
           "delivered_priority": 24,
-          "delivered_corporate": 58007,
+          "delivered_corporate": 58006,
           "delivered_taxi": 793,
           "delivered_general": 1080,
           "remaining_total": 0,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28920,
-          "selected_total": 63292,
+          "selected_total": 63287,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T07:31:19.663Z"
+      "timestamp": "2026-12-10T07:41:19.921Z"
     }
   ]
 }
