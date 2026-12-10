@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "timestamp": "2026-12-10T01:01:21.326Z",
+  "timestamp": "2026-12-10T01:11:36.296Z",
   "total_regions": 161,
   "success_count": 161,
   "failed_count": 0,
@@ -770,10 +770,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -858,10 +858,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -1021,7 +1021,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "부산",
@@ -1788,10 +1788,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -1876,10 +1876,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -2039,7 +2039,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "대구",
@@ -2798,10 +2798,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -2886,10 +2886,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -3025,7 +3025,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "인천",
@@ -3784,10 +3784,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -3872,10 +3872,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -4019,7 +4019,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "광주",
@@ -4786,10 +4786,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -4874,10 +4874,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -5037,7 +5037,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z",
+      "timestamp": "2026-12-10T01:11:36.296Z",
       "convLocalExceptions": {
         "테슬라코리아___Model Y premium L AWD": 640000
       }
@@ -5799,10 +5799,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -5887,10 +5887,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -6034,7 +6034,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "울산",
@@ -6793,10 +6793,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -6881,10 +6881,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -7044,7 +7044,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "세종",
@@ -7811,10 +7811,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -7899,10 +7899,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -8062,7 +8062,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -8821,10 +8821,10 @@
           "local": 700000,
           "total": 2400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 870000,
           "total": 2970000
@@ -8909,10 +8909,10 @@
           "local": 1800000,
           "total": 6120000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1970000,
           "total": 6700000
@@ -9072,7 +9072,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -9831,10 +9831,10 @@
           "local": 530000,
           "total": 2230000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 660000,
           "total": 2760000
@@ -9919,10 +9919,10 @@
           "local": 1360000,
           "total": 5680000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1490000,
           "total": 6220000
@@ -10066,7 +10066,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -10833,10 +10833,10 @@
           "local": 620000,
           "total": 2320000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 770000,
           "total": 2870000
@@ -10921,10 +10921,10 @@
           "local": 1580000,
           "total": 5900000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1730000,
           "total": 6460000
@@ -11084,7 +11084,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -11843,10 +11843,10 @@
           "local": 720000,
           "total": 2420000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 890000,
           "total": 2990000
@@ -11931,10 +11931,10 @@
           "local": 1830000,
           "total": 6150000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2010000,
           "total": 6740000
@@ -12070,7 +12070,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -12837,10 +12837,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -12925,10 +12925,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -13088,7 +13088,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z",
+      "timestamp": "2026-12-10T01:11:36.296Z",
       "convLocalExceptions": {
         "테슬라코리아___Model Y Premium Long Range AWD (2027)": 640000
       }
@@ -13850,10 +13850,10 @@
           "local": 1190000,
           "total": 2890000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1470000,
           "total": 3570000
@@ -13938,10 +13938,10 @@
           "local": 3020000,
           "total": 7340000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3310000,
           "total": 8040000
@@ -14085,7 +14085,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -14852,10 +14852,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -14940,10 +14940,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -15103,7 +15103,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -15862,10 +15862,10 @@
           "local": 950000,
           "total": 2650000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1170000,
           "total": 3270000
@@ -15950,10 +15950,10 @@
           "local": 2410000,
           "total": 6730000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2640000,
           "total": 7370000
@@ -16113,7 +16113,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -16880,10 +16880,10 @@
           "local": 680000,
           "total": 2380000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 840000,
           "total": 2940000
@@ -16968,10 +16968,10 @@
           "local": 1720000,
           "total": 6040000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1890000,
           "total": 6620000
@@ -17131,7 +17131,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -17898,10 +17898,10 @@
           "local": 680000,
           "total": 2380000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 840000,
           "total": 2940000
@@ -17986,10 +17986,10 @@
           "local": 1720000,
           "total": 6040000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1890000,
           "total": 6620000
@@ -18149,7 +18149,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -18892,10 +18892,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -18964,10 +18964,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -19095,7 +19095,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -19854,10 +19854,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -19942,10 +19942,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -20097,7 +20097,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -20864,10 +20864,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -20952,10 +20952,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -21115,7 +21115,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -21882,10 +21882,10 @@
           "local": 790000,
           "total": 2490000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 980000,
           "total": 3080000
@@ -21970,10 +21970,10 @@
           "local": 2010000,
           "total": 6330000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2200000,
           "total": 6930000
@@ -22133,7 +22133,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -22820,10 +22820,10 @@
           "local": 680000,
           "total": 2380000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 840000,
           "total": 2940000
@@ -22892,10 +22892,10 @@
           "local": 1720000,
           "total": 6040000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1890000,
           "total": 6620000
@@ -23023,7 +23023,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -23766,10 +23766,10 @@
           "local": 820000,
           "total": 2520000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1010000,
           "total": 3110000
@@ -23838,10 +23838,10 @@
           "local": 2080000,
           "total": 6400000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2280000,
           "total": 7010000
@@ -23969,7 +23969,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -24728,10 +24728,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -24808,10 +24808,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -24947,7 +24947,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -25714,10 +25714,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -25802,10 +25802,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -25965,7 +25965,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -26732,10 +26732,10 @@
           "local": 730000,
           "total": 2430000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 900000,
           "total": 3000000
@@ -26820,10 +26820,10 @@
           "local": 1870000,
           "total": 6190000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2030000,
           "total": 6760000
@@ -26983,7 +26983,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -27750,10 +27750,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -27838,10 +27838,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -28001,7 +28001,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -28760,10 +28760,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -28848,10 +28848,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -29011,7 +29011,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -29770,10 +29770,10 @@
           "local": 1020000,
           "total": 2720000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1260000,
           "total": 3360000
@@ -29858,10 +29858,10 @@
           "local": 2590000,
           "total": 6910000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2830000,
           "total": 7560000
@@ -29997,7 +29997,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -30756,10 +30756,10 @@
           "local": 680000,
           "total": 2380000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 840000,
           "total": 2940000
@@ -30844,10 +30844,10 @@
           "local": 1720000,
           "total": 6040000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1890000,
           "total": 6620000
@@ -30991,7 +30991,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -31758,10 +31758,10 @@
           "local": 560000,
           "total": 2260000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 700000,
           "total": 2800000
@@ -31846,10 +31846,10 @@
           "local": 1440000,
           "total": 5760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1570000,
           "total": 6300000
@@ -32009,7 +32009,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -32768,10 +32768,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -32856,10 +32856,10 @@
           "local": 1290000,
           "total": 5610000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1410000,
           "total": 6140000
@@ -33011,7 +33011,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z",
+      "timestamp": "2026-12-10T01:11:36.296Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive SE": 850000
       }
@@ -33773,10 +33773,10 @@
           "local": 700000,
           "total": 2400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 870000,
           "total": 2970000
@@ -33861,10 +33861,10 @@
           "local": 1800000,
           "total": 6120000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1970000,
           "total": 6700000
@@ -34016,7 +34016,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -34759,10 +34759,10 @@
           "local": 680000,
           "total": 2380000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 840000,
           "total": 2940000
@@ -34831,10 +34831,10 @@
           "local": 1720000,
           "total": 6040000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1890000,
           "total": 6620000
@@ -34962,7 +34962,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z",
+      "timestamp": "2026-12-10T01:11:36.296Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive": 1100000,
         "BMW___iX1 eDrive20 (11HM)": 940000,
@@ -35726,10 +35726,10 @@
           "local": 1170000,
           "total": 2870000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1450000,
           "total": 3550000
@@ -35814,10 +35814,10 @@
           "local": 2970000,
           "total": 7290000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3260000,
           "total": 7990000
@@ -35953,7 +35953,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -36712,10 +36712,10 @@
           "local": 1610000,
           "total": 3310000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1990000,
           "total": 4090000
@@ -36800,10 +36800,10 @@
           "local": 4100000,
           "total": 8420000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4490000,
           "total": 9220000
@@ -36955,7 +36955,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경기",
@@ -37642,10 +37642,10 @@
           "local": 560000,
           "total": 2260000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 700000,
           "total": 2800000
@@ -37714,10 +37714,10 @@
           "local": 1440000,
           "total": 5760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1570000,
           "total": 6300000
@@ -37845,7 +37845,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z",
+      "timestamp": "2026-12-10T01:11:36.296Z",
       "convLocalExceptions": {
         "BMW___iX1 eDrive20 (11HM)": 780000,
         "BMW___iX2 eDrive20 (71GN)": 790000
@@ -38536,10 +38536,10 @@
           "local": 1130000,
           "total": 2830000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1400000,
           "total": 3500000
@@ -38608,10 +38608,10 @@
           "local": 2880000,
           "total": 7200000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3150000,
           "total": 7880000
@@ -38739,7 +38739,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -39482,10 +39482,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -39554,10 +39554,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -39685,7 +39685,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -40444,10 +40444,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -40524,10 +40524,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -40663,7 +40663,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -41350,10 +41350,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -41422,10 +41422,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -41553,7 +41553,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -42312,10 +42312,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -42400,10 +42400,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -42539,7 +42539,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -43226,10 +43226,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -43298,10 +43298,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 0,
           "total": 4730000
@@ -43429,7 +43429,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -44188,10 +44188,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -44276,10 +44276,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -44431,7 +44431,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -45198,10 +45198,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -45286,10 +45286,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -45449,7 +45449,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -46120,10 +46120,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -46192,10 +46192,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -46307,7 +46307,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z",
+      "timestamp": "2026-12-10T01:11:36.296Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive": 1370000
       }
@@ -47069,10 +47069,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -47149,10 +47149,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -47288,7 +47288,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -48031,10 +48031,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -48103,10 +48103,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -48234,7 +48234,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -49001,10 +49001,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -49089,10 +49089,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -49252,7 +49252,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -49939,10 +49939,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -50011,10 +50011,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -50142,7 +50142,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -50901,10 +50901,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -50981,10 +50981,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -51120,7 +51120,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -51879,10 +51879,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -51967,10 +51967,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -52114,7 +52114,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -52881,10 +52881,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -52969,10 +52969,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -53132,7 +53132,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -53891,10 +53891,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -53979,10 +53979,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -54134,7 +54134,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -54893,10 +54893,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -54981,10 +54981,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -55120,7 +55120,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "강원",
@@ -55879,10 +55879,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -55967,10 +55967,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 0,
           "total": 4730000
@@ -56122,7 +56122,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -56889,10 +56889,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -56977,10 +56977,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -57140,7 +57140,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -57899,10 +57899,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -57987,10 +57987,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -58126,7 +58126,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -58813,10 +58813,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -58885,10 +58885,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -59016,7 +59016,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -59775,10 +59775,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -59863,10 +59863,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -60018,7 +60018,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -60785,10 +60785,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -60873,10 +60873,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -61036,7 +61036,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -61803,10 +61803,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -61891,10 +61891,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -62054,7 +62054,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -62821,10 +62821,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -62909,10 +62909,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -63072,7 +63072,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -63831,10 +63831,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -63919,10 +63919,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -64058,7 +64058,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -64825,10 +64825,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -64913,10 +64913,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -65076,7 +65076,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -65819,10 +65819,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -65891,10 +65891,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -66022,7 +66022,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -66709,10 +66709,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -66781,10 +66781,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -66912,7 +66912,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -67655,10 +67655,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -67727,10 +67727,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -67858,7 +67858,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -68545,10 +68545,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -68617,10 +68617,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -68748,7 +68748,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -69507,10 +69507,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -69595,10 +69595,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -69750,7 +69750,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -70509,10 +70509,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -70597,10 +70597,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -70736,7 +70736,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -71479,10 +71479,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -71551,10 +71551,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -71682,7 +71682,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -72441,10 +72441,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -72529,10 +72529,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -72676,7 +72676,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -73435,10 +73435,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -73523,10 +73523,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -73678,7 +73678,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -74365,10 +74365,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -74437,10 +74437,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -74568,7 +74568,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -75255,10 +75255,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -75327,10 +75327,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -75458,7 +75458,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -76217,10 +76217,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -76305,10 +76305,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -76444,7 +76444,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -77211,10 +77211,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -77299,10 +77299,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -77462,7 +77462,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -78221,10 +78221,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -78309,10 +78309,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -78448,7 +78448,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -79135,10 +79135,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -79207,10 +79207,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -79338,7 +79338,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -80097,10 +80097,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -80185,10 +80185,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -80340,7 +80340,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -81099,10 +81099,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -81187,10 +81187,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -81326,7 +81326,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -82085,10 +82085,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -82173,10 +82173,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -82312,7 +82312,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -82999,10 +82999,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -83071,10 +83071,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -83202,7 +83202,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -83961,10 +83961,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -84049,10 +84049,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -84188,7 +84188,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -84955,10 +84955,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -85043,10 +85043,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -85206,7 +85206,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -85965,10 +85965,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -86053,10 +86053,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -86192,7 +86192,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -86879,10 +86879,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -86951,10 +86951,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -87082,7 +87082,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -87841,10 +87841,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -87929,10 +87929,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -88084,7 +88084,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -88755,10 +88755,10 @@
           "local": 1820000,
           "total": 3520000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 0,
           "total": 2100000
@@ -88827,10 +88827,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -88942,7 +88942,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -89701,10 +89701,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -89789,10 +89789,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -89944,7 +89944,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -90687,10 +90687,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -90759,10 +90759,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -90890,7 +90890,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -91649,10 +91649,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -91737,10 +91737,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -91876,7 +91876,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전북",
@@ -92635,10 +92635,10 @@
           "local": 1840000,
           "total": 3540000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2280000,
           "total": 4380000
@@ -92723,10 +92723,10 @@
           "local": 4690000,
           "total": 9010000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5130000,
           "total": 9860000
@@ -92862,7 +92862,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -93621,10 +93621,10 @@
           "local": 1190000,
           "total": 2890000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1470000,
           "total": 3570000
@@ -93709,10 +93709,10 @@
           "local": 3020000,
           "total": 7340000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3310000,
           "total": 8040000
@@ -93848,7 +93848,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -94615,10 +94615,10 @@
           "local": 1190000,
           "total": 2890000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1470000,
           "total": 3570000
@@ -94703,10 +94703,10 @@
           "local": 3020000,
           "total": 7340000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3310000,
           "total": 8040000
@@ -94866,7 +94866,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -95609,10 +95609,10 @@
           "local": 1190000,
           "total": 2890000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1470000,
           "total": 3570000
@@ -95681,10 +95681,10 @@
           "local": 3020000,
           "total": 7340000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3310000,
           "total": 8040000
@@ -95812,7 +95812,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -96571,10 +96571,10 @@
           "local": 1190000,
           "total": 2890000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1470000,
           "total": 3570000
@@ -96659,10 +96659,10 @@
           "local": 3020000,
           "total": 7340000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3310000,
           "total": 8040000
@@ -96798,7 +96798,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -97557,10 +97557,10 @@
           "local": 850000,
           "total": 2550000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1050000,
           "total": 3150000
@@ -97645,10 +97645,10 @@
           "local": 2160000,
           "total": 6480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2360000,
           "total": 7090000
@@ -97792,7 +97792,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -98479,10 +98479,10 @@
           "local": 2260000,
           "total": 3960000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2800000,
           "total": 4900000
@@ -98551,10 +98551,10 @@
           "local": 5760000,
           "total": 10080000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 6300000,
           "total": 11030000
@@ -98682,7 +98682,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -99441,10 +99441,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -99529,10 +99529,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -99668,7 +99668,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -100411,10 +100411,10 @@
           "local": 2080000,
           "total": 3780000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2570000,
           "total": 4670000
@@ -100483,10 +100483,10 @@
           "local": 5580000,
           "total": 9900000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 6550000,
           "total": 11280000
@@ -100614,7 +100614,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -101301,10 +101301,10 @@
           "local": 1980000,
           "total": 3680000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2450000,
           "total": 4550000
@@ -101373,10 +101373,10 @@
           "local": 5040000,
           "total": 9360000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5510000,
           "total": 10240000
@@ -101504,7 +101504,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -102263,10 +102263,10 @@
           "local": 2550000,
           "total": 4250000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 3150000,
           "total": 5250000
@@ -102351,10 +102351,10 @@
           "local": 6480000,
           "total": 10800000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 7090000,
           "total": 11820000
@@ -102498,7 +102498,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z",
+      "timestamp": "2026-12-10T01:11:36.296Z",
       "convLocalExceptions": {
         "기아___PV5 패신저 5인승(1-2-2) 롱레인지": 6870000,
         "기아___PV5 패신저 7인승(2-2-3) 롱레인지": 6820000,
@@ -103249,10 +103249,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -103321,10 +103321,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -103452,7 +103452,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -104139,10 +104139,10 @@
           "local": 2260000,
           "total": 3960000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2800000,
           "total": 4900000
@@ -104211,10 +104211,10 @@
           "local": 5760000,
           "total": 10080000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 6300000,
           "total": 11030000
@@ -104342,7 +104342,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -105101,10 +105101,10 @@
           "local": 2260000,
           "total": 3960000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2800000,
           "total": 4900000
@@ -105189,10 +105189,10 @@
           "local": 5760000,
           "total": 10080000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 6300000,
           "total": 11030000
@@ -105344,7 +105344,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -106103,10 +106103,10 @@
           "local": 2450000,
           "total": 4150000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2850000,
           "total": 4950000
@@ -106191,10 +106191,10 @@
           "local": 5820000,
           "total": 10140000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 6230000,
           "total": 10960000
@@ -106338,7 +106338,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -107105,10 +107105,10 @@
           "local": 1940000,
           "total": 3640000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2220000,
           "total": 4320000
@@ -107193,10 +107193,10 @@
           "local": 4520000,
           "total": 8840000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4060000,
           "total": 8790000
@@ -107356,7 +107356,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -108115,10 +108115,10 @@
           "local": 1190000,
           "total": 2890000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1470000,
           "total": 3570000
@@ -108203,10 +108203,10 @@
           "local": 3020000,
           "total": 7340000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3310000,
           "total": 8040000
@@ -108342,7 +108342,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -109029,10 +109029,10 @@
           "local": 1980000,
           "total": 3680000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2450000,
           "total": 4550000
@@ -109101,10 +109101,10 @@
           "local": 5040000,
           "total": 9360000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5510000,
           "total": 10240000
@@ -109232,7 +109232,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -109919,10 +109919,10 @@
           "local": 2040000,
           "total": 3740000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2520000,
           "total": 4620000
@@ -109991,10 +109991,10 @@
           "local": 5180000,
           "total": 9500000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5670000,
           "total": 10400000
@@ -110122,7 +110122,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -110881,10 +110881,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -110969,10 +110969,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -111108,7 +111108,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -111851,10 +111851,10 @@
           "local": 2550000,
           "total": 4250000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 3150000,
           "total": 5250000
@@ -111923,10 +111923,10 @@
           "local": 6480000,
           "total": 10800000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 7090000,
           "total": 11820000
@@ -112054,7 +112054,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -112813,10 +112813,10 @@
           "local": 2450000,
           "total": 4150000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2850000,
           "total": 4950000
@@ -112901,10 +112901,10 @@
           "local": 5870000,
           "total": 10190000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5480000,
           "total": 10210000
@@ -113056,7 +113056,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "전남",
@@ -113815,10 +113815,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -113903,10 +113903,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -114042,7 +114042,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -114729,10 +114729,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -114801,10 +114801,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -114932,7 +114932,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -115619,10 +115619,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -115691,10 +115691,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -115822,7 +115822,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -116581,10 +116581,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -116669,10 +116669,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -116808,7 +116808,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -117575,10 +117575,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -117663,10 +117663,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -117826,7 +117826,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -118585,10 +118585,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -118673,10 +118673,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -118812,7 +118812,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -119579,10 +119579,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -119667,10 +119667,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -119830,7 +119830,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -120597,10 +120597,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -120685,10 +120685,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -120848,7 +120848,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -121607,10 +121607,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -121695,10 +121695,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -121842,7 +121842,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -122609,10 +122609,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -122697,10 +122697,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -122860,7 +122860,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -123619,10 +123619,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -123707,10 +123707,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -123862,7 +123862,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -124549,10 +124549,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -124621,10 +124621,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -124752,7 +124752,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -125511,10 +125511,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -125599,10 +125599,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -125746,7 +125746,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -126513,10 +126513,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -126601,10 +126601,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -126764,7 +126764,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -127523,10 +127523,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -127611,10 +127611,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -127758,7 +127758,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -128501,10 +128501,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -128573,10 +128573,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -128704,7 +128704,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -129391,10 +129391,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -129463,10 +129463,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -129594,7 +129594,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -130281,10 +130281,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -130353,10 +130353,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -130484,7 +130484,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -131251,10 +131251,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -131339,10 +131339,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -131502,7 +131502,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -132189,10 +132189,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -132261,10 +132261,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -132392,7 +132392,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -133151,10 +133151,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -133239,10 +133239,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 0,
           "total": 4730000
@@ -133394,7 +133394,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -134161,10 +134161,10 @@
           "local": 1750000,
           "total": 3450000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2160000,
           "total": 4260000
@@ -134249,10 +134249,10 @@
           "local": 4440000,
           "total": 8760000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4870000,
           "total": 9600000
@@ -134412,7 +134412,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경북",
@@ -135179,10 +135179,10 @@
           "local": 3210000,
           "total": 4910000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 3960000,
           "total": 6060000
@@ -135267,10 +135267,10 @@
           "local": 8160000,
           "total": 12480000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 8930000,
           "total": 13660000
@@ -135430,7 +135430,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -136189,10 +136189,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -136277,10 +136277,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -136424,7 +136424,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -137183,10 +137183,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -137271,10 +137271,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -137426,7 +137426,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -138193,10 +138193,10 @@
           "local": 1620000,
           "total": 3320000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2000000,
           "total": 4100000
@@ -138281,10 +138281,10 @@
           "local": 4100000,
           "total": 8420000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4490000,
           "total": 9220000
@@ -138444,7 +138444,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -139211,10 +139211,10 @@
           "local": 600000,
           "total": 2300000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 740000,
           "total": 2840000
@@ -139299,10 +139299,10 @@
           "local": 1520000,
           "total": 5840000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1660000,
           "total": 6390000
@@ -139462,7 +139462,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -140221,10 +140221,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -140301,10 +140301,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -140440,7 +140440,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -141199,10 +141199,10 @@
           "local": 680000,
           "total": 2380000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 840000,
           "total": 2940000
@@ -141287,10 +141287,10 @@
           "local": 1720000,
           "total": 6040000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1880000,
           "total": 6610000
@@ -141426,7 +141426,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -142193,10 +142193,10 @@
           "local": 600000,
           "total": 2300000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 740000,
           "total": 2840000
@@ -142281,10 +142281,10 @@
           "local": 1520000,
           "total": 5840000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1660000,
           "total": 6390000
@@ -142444,7 +142444,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -143211,10 +143211,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -143299,10 +143299,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -143462,7 +143462,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -144221,10 +144221,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -144309,10 +144309,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -144456,7 +144456,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -145215,10 +145215,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -145303,10 +145303,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -145442,7 +145442,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -146129,10 +146129,10 @@
           "local": 1190000,
           "total": 2890000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1470000,
           "total": 3570000
@@ -146201,10 +146201,10 @@
           "local": 3010000,
           "total": 7330000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3290000,
           "total": 8020000
@@ -146332,7 +146332,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -147099,10 +147099,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -147187,10 +147187,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -147350,7 +147350,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -148109,10 +148109,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -148197,10 +148197,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -148352,7 +148352,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -149119,10 +149119,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -149207,10 +149207,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -149370,7 +149370,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -150113,10 +150113,10 @@
           "local": 510000,
           "total": 2210000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 630000,
           "total": 2730000
@@ -150185,10 +150185,10 @@
           "local": 1300000,
           "total": 5620000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1420000,
           "total": 6150000
@@ -150316,7 +150316,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -151075,10 +151075,10 @@
           "local": 650000,
           "total": 2350000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 800000,
           "total": 2900000
@@ -151163,10 +151163,10 @@
           "local": 1640000,
           "total": 5960000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 1790000,
           "total": 6520000
@@ -151302,7 +151302,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -151989,10 +151989,10 @@
           "local": 1050000,
           "total": 2750000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1300000,
           "total": 3400000
@@ -152061,10 +152061,10 @@
           "local": 2670000,
           "total": 6990000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 2920000,
           "total": 7650000
@@ -152192,7 +152192,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "경남",
@@ -152959,10 +152959,10 @@
           "local": 2070000,
           "total": 3770000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2560000,
           "total": 4660000
@@ -153047,10 +153047,10 @@
           "local": 5270000,
           "total": 9590000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 5770000,
           "total": 10500000
@@ -153210,7 +153210,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "제주",
@@ -153969,10 +153969,10 @@
           "local": 1170000,
           "total": 2870000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 1440000,
           "total": 3540000
@@ -154057,10 +154057,10 @@
           "local": 2980000,
           "total": 7300000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 3260000,
           "total": 7990000
@@ -154220,7 +154220,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "공단",
@@ -154979,10 +154979,10 @@
           "local": 0,
           "total": 1700000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 0,
           "total": 2100000
@@ -155059,10 +155059,10 @@
           "local": 0,
           "total": 4320000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 0,
           "total": 4730000
@@ -155198,7 +155198,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충북",
@@ -155965,10 +155965,10 @@
           "local": 1700000,
           "total": 3400000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2100000,
           "total": 4200000
@@ -156053,10 +156053,10 @@
           "local": 4320000,
           "total": 8640000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4730000,
           "total": 9460000
@@ -156216,7 +156216,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     },
     {
       "parentName": "충남",
@@ -156983,10 +156983,10 @@
           "local": 1760000,
           "total": 3460000
         },
-        "테슬라코리아___Model Y Long Range(2025)": {
+        "테슬라코리아___Model Y Long Range (2025)": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
-          "model": "Model Y Long Range(2025)",
+          "model": "Model Y Long Range (2025)",
           "national": 2100000,
           "local": 2170000,
           "total": 4270000
@@ -157071,10 +157071,10 @@
           "local": 4470000,
           "total": 8790000
         },
-        "폭스바겐그룹코리아___iD.5 Pro": {
+        "폭스바겐그룹코리아___ID.5 Pro": {
           "type": "일반승용",
           "manufacturer": "폭스바겐그룹코리아",
-          "model": "iD.5 Pro",
+          "model": "ID.5 Pro",
           "national": 4730000,
           "local": 4890000,
           "total": 9620000
@@ -157234,7 +157234,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-10T01:01:21.326Z"
+      "timestamp": "2026-12-10T01:11:36.296Z"
     }
   ]
 }
