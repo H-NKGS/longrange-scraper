@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-10T09:01:41Z",
-  "changed": 0,
+  "ts": "2026-12-10T12:51:40Z",
+  "changed": 1,
   "ok": true,
-  "http": "0",
-  "reason": "no-change"
+  "http": "200",
+  "reason": "ok"
 }
