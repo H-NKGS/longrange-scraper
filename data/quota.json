@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T01:51:22.205Z",
+  "timestamp": "2026-12-11T02:01:24.002Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -751,16 +751,16 @@
           "registered_corporate": 66,
           "registered_taxi": 105,
           "registered_general": 2655,
-          "delivered_total": 4244,
+          "delivered_total": 4245,
           "delivered_priority": 1419,
           "delivered_corporate": 66,
           "delivered_taxi": 105,
-          "delivered_general": 2654,
+          "delivered_general": 2655,
           "remaining_total": 0,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 1328,
+          "remaining_general": 1327,
           "selected_total": 4245,
           "selectedRemaining_total": 0,
           "note": "★★ 전기승용차 대상자 선정 마감 종료 (2026.11.30. 09:00 기준) ★★ &#xa; &#xa; ★ 2026년 전기자동차 승용 추가 보급사업 일정 안내 ★&#xa; &#xa;   ○ 신청기간: 2026. 11. 6.(금) 15:00 ~ 16:30&#xa;      ※ 2026년 11월 6일 16시 30분 기준 접수물량의 150% 초과 접수로 접수 마감&#xa; &#xa;   ○ 보급기간: 2026. 11. 9.(월) ~ 12. 4.(금) 예산소진 시 조기마감&#xa; &#xa;   ○ 보급대수: 750대&#xa;      ※ 우선순위 없으며, 보급대수는 보급여건 및 예산범위 내에서 변동 가능&#xa;      ※ 보급대수의 150% 초과 접수 시 접수를 중단할 수 있음."
@@ -947,12 +947,12 @@
           "registered_corporate": 15,
           "registered_taxi": 19,
           "registered_general": 809,
-          "delivered_total": 1052,
-          "delivered_priority": 320,
+          "delivered_total": 1053,
+          "delivered_priority": 321,
           "delivered_corporate": 15,
           "delivered_taxi": 14,
           "delivered_general": 703,
-          "remaining_total": 393,
+          "remaining_total": 392,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
@@ -4503,9 +4503,9 @@
           "registered_corporate": 68259,
           "registered_taxi": 1087,
           "registered_general": 1424,
-          "delivered_total": 60013,
+          "delivered_total": 60033,
           "delivered_priority": 24,
-          "delivered_corporate": 58114,
+          "delivered_corporate": 58134,
           "delivered_taxi": 795,
           "delivered_general": 1080,
           "remaining_total": 0,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28920,
-          "selected_total": 63275,
+          "selected_total": 63276,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-11T01:51:22.151Z"
+      "timestamp": "2026-12-11T02:01:23.942Z"
     }
   ]
 }
