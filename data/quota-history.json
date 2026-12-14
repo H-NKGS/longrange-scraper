@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "lastUpdated": "2026. 12. 14. AM 10:41:24 KST",
+  "lastUpdated": "2026. 12. 14. AM 10:51:23 KST",
   "regions": {
     "1100": {
       "name": "서울특별시",
@@ -1446650,11 +1446650,11 @@
             "general": 348
           },
           "registered": {
-            "total": 2687,
-            "priority": 395,
+            "total": 2685,
+            "priority": 394,
             "corporate": 55,
             "taxi": 237,
-            "general": 2000
+            "general": 1999
           },
           "delivered": {
             "total": 2643,
@@ -1446663,7 +1446663,7 @@
             "taxi": 237,
             "general": 1968
           },
-          "selected": 2687,
+          "selected": 2685,
           "selectedRemaining": 0
         }
       },
@@ -1447629,11 +1447629,11 @@
             "general": 1445
           },
           "remaining": {
-            "total": 388,
+            "total": 387,
             "priority": 0,
             "corporate": 0,
             "taxi": 0,
-            "general": 738
+            "general": 737
           },
           "registered": {
             "total": 1208,
@@ -1447643,11 +1447643,11 @@
             "general": 809
           },
           "delivered": {
-            "total": 1057,
+            "total": 1058,
             "priority": 321,
             "corporate": 15,
             "taxi": 14,
-            "general": 707
+            "general": 708
           },
           "selected": 1088,
           "selectedRemaining": 357
@@ -1448520,11 +1448520,11 @@
             "general": 241
           },
           "registered": {
-            "total": 867,
+            "total": 866,
             "priority": 228,
             "corporate": 7,
             "taxi": 36,
-            "general": 596
+            "general": 595
           },
           "delivered": {
             "total": 751,
@@ -1449268,8 +1449268,8 @@
             "general": 56
           },
           "registered": {
-            "total": 1375,
-            "priority": 192,
+            "total": 1374,
+            "priority": 191,
             "corporate": 20,
             "taxi": 71,
             "general": 1092
@@ -1449281,7 +1449281,7 @@
             "taxi": 55,
             "general": 788
           },
-          "selected": 1375,
+          "selected": 1374,
           "selectedRemaining": 0
         }
       },
@@ -1449370,11 +1449370,11 @@
             "general": 97
           },
           "registered": {
-            "total": 482,
-            "priority": 122,
+            "total": 480,
+            "priority": 121,
             "corporate": 13,
             "taxi": 19,
-            "general": 328
+            "general": 327
           },
           "delivered": {
             "total": 397,
@@ -1449383,7 +1449383,7 @@
             "taxi": 13,
             "general": 267
           },
-          "selected": 482,
+          "selected": 480,
           "selectedRemaining": 0
         }
       },
@@ -1449846,11 +1449846,11 @@
             "general": 14
           },
           "registered": {
-            "total": 478,
-            "priority": 134,
+            "total": 476,
+            "priority": 133,
             "corporate": 15,
             "taxi": 16,
-            "general": 313
+            "general": 312
           },
           "delivered": {
             "total": 389,
@@ -1449859,7 +1449859,7 @@
             "taxi": 16,
             "general": 257
           },
-          "selected": 478,
+          "selected": 476,
           "selectedRemaining": 0
         }
       },
@@ -1449914,11 +1449914,11 @@
             "general": 0
           },
           "registered": {
-            "total": 163,
+            "total": 161,
             "priority": 40,
             "corporate": 6,
             "taxi": 0,
-            "general": 117
+            "general": 115
           },
           "delivered": {
             "total": 125,
@@ -1449927,7 +1449927,7 @@
             "taxi": 0,
             "general": 88
           },
-          "selected": 163,
+          "selected": 161,
           "selectedRemaining": 0
         }
       },
@@ -1449948,11 +1449948,11 @@
             "general": 5
           },
           "registered": {
-            "total": 125,
+            "total": 124,
             "priority": 35,
             "corporate": 2,
             "taxi": 0,
-            "general": 88
+            "general": 87
           },
           "delivered": {
             "total": 91,
@@ -1449961,7 +1449961,7 @@
             "taxi": 0,
             "general": 59
           },
-          "selected": 96,
+          "selected": 95,
           "selectedRemaining": 0
         }
       },
@@ -1450016,11 +1450016,11 @@
             "general": 0
           },
           "registered": {
-            "total": 201,
+            "total": 200,
             "priority": 40,
             "corporate": 6,
             "taxi": 0,
-            "general": 155
+            "general": 154
           },
           "delivered": {
             "total": 122,
@@ -1450029,7 +1450029,7 @@
             "taxi": 0,
             "general": 100
           },
-          "selected": 127,
+          "selected": 126,
           "selectedRemaining": 0
         }
       },
@@ -1450084,11 +1450084,11 @@
             "general": 27
           },
           "registered": {
-            "total": 186,
+            "total": 185,
             "priority": 34,
             "corporate": 9,
             "taxi": 2,
-            "general": 141
+            "general": 140
           },
           "delivered": {
             "total": 115,
@@ -1450097,7 +1450097,7 @@
             "taxi": 2,
             "general": 86
           },
-          "selected": 184,
+          "selected": 183,
           "selectedRemaining": 0
         }
       },
@@ -1450254,11 +1450254,11 @@
             "general": 126
           },
           "registered": {
-            "total": 386,
+            "total": 385,
             "priority": 84,
             "corporate": 5,
             "taxi": 10,
-            "general": 287
+            "general": 286
           },
           "delivered": {
             "total": 239,
@@ -1450267,7 +1450267,7 @@
             "taxi": 10,
             "general": 166
           },
-          "selected": 384,
+          "selected": 383,
           "selectedRemaining": 0
         }
       },
@@ -1450356,11 +1450356,11 @@
             "general": 22
           },
           "registered": {
-            "total": 245,
+            "total": 244,
             "priority": 48,
             "corporate": 9,
             "taxi": 3,
-            "general": 185
+            "general": 184
           },
           "delivered": {
             "total": 238,
@@ -1450369,7 +1450369,7 @@
             "taxi": 3,
             "general": 180
           },
-          "selected": 245,
+          "selected": 244,
           "selectedRemaining": 0
         }
       },
@@ -1451886,11 +1451886,11 @@
             "general": 28919
           },
           "registered": {
-            "total": 69836,
+            "total": 69834,
             "priority": 37,
             "corporate": 67299,
             "taxi": 1084,
-            "general": 1416
+            "general": 1414
           },
           "delivered": {
             "total": 60269,
@@ -1451899,7 +1451899,7 @@
             "taxi": 796,
             "general": 1081
           },
-          "selected": 63176,
+          "selected": 63175,
           "selectedRemaining": 0
         }
       },
