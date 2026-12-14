@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T00:11:28.766Z",
+  "timestamp": "2026-12-14T00:21:22.419Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -382,8 +382,8 @@
           "quota_corporate": 0,
           "quota_taxi": 35,
           "quota_general": 970,
-          "registered_total": 872,
-          "registered_priority": 282,
+          "registered_total": 871,
+          "registered_priority": 281,
           "registered_corporate": 18,
           "registered_taxi": 14,
           "registered_general": 558,
@@ -397,8 +397,8 @@
           "remaining_corporate": 0,
           "remaining_taxi": 22,
           "remaining_general": 454,
-          "selected_total": 867,
-          "selectedRemaining_total": 183,
+          "selected_total": 866,
+          "selectedRemaining_total": 184,
           "note": "★ 1차 공고 접수 마감&#xa; ★ 2차 공고(화물) 마감&#xa; ★ 2차 공고(승용) 마감&#xa; ★ 3차 공고 (승용, 화물) 마감&#xa; &#xa; 2026년도 전기자동차 보급 사업(3차)&#xa; ○ 사업 개요&#xa;   - 사업명 : 2026년 전기자동차 보급 사업(3차)&#xa;   - 보급대수 : 승용 300대, 화물 50대, 승합 1대&#xa;   - 접수기간 : 2026. 9. 30.(수) 14:00 ~ 2026. 12. 4.(금) 18:00&#xa;   - 지원대상 : 신청일 기준 60일 이상 연속하여 광명시에 주소를 둔 자&#xa;     · (개인) 18세 이상 시민&#xa;     · (개인사업자) 대표자의 주민등록등본상 주소가 광명시인 사업자&#xa;     · (법인, 기관) 광명시 내 사업장(본사, 지사, 공장, 자동차 대여사업소 등)이 위치한 법인 및 기업&#xa;   - 보급기준 : 1대&#xa; &#xa; ※ 기존 접수 건은 취소 후 다시 신청하시기 바랍니다.&#xa; ※ 자세한 내용은 공고문을 참고하시기 바랍니다.&#xa; ※ 신청서 접수 후 처리 기한은 7일 입니다. 접수순으로 처리 중이오니 독촉전화는 자제해 주시기 바랍니다.&#xa; ※ 모든 서류에 원본대조필 날인 후 시스템 첨부바랍니다.(원본서류 우편발송 X)&#xa; ※ 무공해차 누리집 출고잔여대수와 실제 잔여대수는 일치하지 않습니다."
         },
         {
@@ -4503,9 +4503,9 @@
           "registered_corporate": 67308,
           "registered_taxi": 1084,
           "registered_general": 1418,
-          "delivered_total": 60259,
+          "delivered_total": 60262,
           "delivered_priority": 24,
-          "delivered_corporate": 58359,
+          "delivered_corporate": 58362,
           "delivered_taxi": 795,
           "delivered_general": 1081,
           "remaining_total": 0,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28919,
-          "selected_total": 63190,
+          "selected_total": 63188,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-14T00:11:28.734Z"
+      "timestamp": "2026-12-14T00:21:22.360Z"
     }
   ]
 }
