@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "lastUpdated": "2026. 12. 14. PM 1:41:23 KST",
+  "lastUpdated": "2026. 12. 14. PM 1:51:20 KST",
   "regions": {
     "1100": {
       "name": "서울특별시",
@@ -1446922,8 +1446922,8 @@
             "general": 275
           },
           "registered": {
-            "total": 731,
-            "priority": 205,
+            "total": 730,
+            "priority": 204,
             "corporate": 12,
             "taxi": 61,
             "general": 453
@@ -1446935,7 +1446935,7 @@
             "taxi": 61,
             "general": 452
           },
-          "selected": 731,
+          "selected": 730,
           "selectedRemaining": 0
         }
       },
@@ -1447629,11 +1447629,11 @@
             "general": 1445
           },
           "remaining": {
-            "total": 383,
+            "total": 382,
             "priority": 0,
             "corporate": 0,
             "taxi": 0,
-            "general": 734
+            "general": 733
           },
           "registered": {
             "total": 1208,
@@ -1447643,11 +1447643,11 @@
             "general": 809
           },
           "delivered": {
-            "total": 1062,
+            "total": 1063,
             "priority": 322,
             "corporate": 15,
             "taxi": 14,
-            "general": 711
+            "general": 712
           },
           "selected": 1088,
           "selectedRemaining": 357
@@ -1447717,7 +1447717,7 @@
             "taxi": 7,
             "general": 313
           },
-          "selected": 448,
+          "selected": 449,
           "selectedRemaining": 0
         }
       },
@@ -1451886,9 +1451886,9 @@
             "general": 28917
           },
           "registered": {
-            "total": 69814,
+            "total": 69803,
             "priority": 36,
-            "corporate": 67284,
+            "corporate": 67273,
             "taxi": 1084,
             "general": 1410
           },
@@ -1451899,7 +1451899,7 @@
             "taxi": 796,
             "general": 1083
           },
-          "selected": 63153,
+          "selected": 63157,
           "selectedRemaining": 0
         }
       },
