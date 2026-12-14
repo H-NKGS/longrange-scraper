@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T04:51:19.873Z",
+  "timestamp": "2026-12-14T05:01:51.067Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -1759,16 +1759,16 @@
           "registered_corporate": 3,
           "registered_taxi": 4,
           "registered_general": 136,
-          "delivered_total": 179,
+          "delivered_total": 180,
           "delivered_priority": 48,
           "delivered_corporate": 3,
           "delivered_taxi": 4,
-          "delivered_general": 124,
-          "remaining_total": 5,
+          "delivered_general": 125,
+          "remaining_total": 4,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 5,
-          "remaining_general": 33,
+          "remaining_general": 32,
           "selected_total": 180,
           "selectedRemaining_total": 4,
           "note": "2026년 전기자동차 보급지원사업 &#xa; 신청기간: 2026. 11. 24.(화) 14:00 ~ 2026. 11. 30. (예산소진시 조기 마감)&#xa; 보급대수: 전기승용 4대&#xa; ※ 신청시작번호 210번"
@@ -4498,14 +4498,14 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 69803,
+          "registered_total": 69797,
           "registered_priority": 36,
-          "registered_corporate": 67273,
+          "registered_corporate": 67267,
           "registered_taxi": 1084,
           "registered_general": 1410,
-          "delivered_total": 60278,
+          "delivered_total": 60279,
           "delivered_priority": 24,
-          "delivered_corporate": 58375,
+          "delivered_corporate": 58376,
           "delivered_taxi": 796,
           "delivered_general": 1083,
           "remaining_total": 0,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28917,
-          "selected_total": 63157,
+          "selected_total": 63155,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
-      "attempts": 1,
-      "timestamp": "2026-12-14T04:51:19.825Z"
+      "attempts": 2,
+      "timestamp": "2026-12-14T05:01:51.025Z"
     }
   ]
 }
