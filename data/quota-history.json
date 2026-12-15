@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "lastUpdated": "2026. 12. 15. PM 4:21:19 KST",
+  "lastUpdated": "2026. 12. 15. PM 4:31:18 KST",
   "regions": {
     "1100": {
       "name": "서울특별시",
@@ -1455988,18 +1455988,18 @@
       "4713": {
         "전기승용": {
           "total": {
-            "total": 1161,
+            "total": 1177,
             "priority": 157,
             "corporate": 0,
             "taxi": 77,
-            "general": 927
+            "general": 943
           },
           "remaining": {
             "total": 0,
             "priority": 0,
             "corporate": 0,
             "taxi": 0,
-            "general": 209
+            "general": 225
           },
           "registered": {
             "total": 1177,
@@ -1457369,13 +1457369,13 @@
             "general": 1401
           },
           "delivered": {
-            "total": 60702,
+            "total": 60744,
             "priority": 24,
-            "corporate": 58788,
+            "corporate": 58830,
             "taxi": 803,
             "general": 1087
           },
-          "selected": 63439,
+          "selected": 63452,
           "selectedRemaining": 0
         }
       },
