@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T06:31:22.042Z",
+  "timestamp": "2026-12-16T06:41:19.068Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28912,
-          "selected_total": 63519,
+          "selected_total": 63518,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-16T06:31:21.984Z"
+      "timestamp": "2026-12-16T06:41:18.953Z"
     }
   ]
 }
