@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T07:52:03.605Z",
+  "timestamp": "2026-12-17T08:01:28.886Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -3439,16 +3439,16 @@
           "registered_corporate": 17,
           "registered_taxi": 22,
           "registered_general": 697,
-          "delivered_total": 1037,
+          "delivered_total": 1038,
           "delivered_priority": 331,
           "delivered_corporate": 17,
           "delivered_taxi": 21,
-          "delivered_general": 668,
+          "delivered_general": 669,
           "remaining_total": 0,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 0,
-          "remaining_general": 317,
+          "remaining_general": 316,
           "selected_total": 1042,
           "selectedRemaining_total": 0,
           "note": "※ 안동시 마감&#xa; &#xa; ◀왼쪽 잔여대수와 실제 잔여대수 다름"
@@ -4498,10 +4498,10 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 69673,
+          "registered_total": 69672,
           "registered_priority": 36,
           "registered_corporate": 67166,
-          "registered_taxi": 1076,
+          "registered_taxi": 1075,
           "registered_general": 1395,
           "delivered_total": 61226,
           "delivered_priority": 24,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-17T07:52:03.549Z"
+      "timestamp": "2026-12-17T08:01:28.612Z"
     }
   ]
 }
