@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "timestamp": "2026-12-18T00:41:26.929Z",
-  "total_vehicles": 126,
+  "timestamp": "2026-12-18T00:51:24.374Z",
+  "total_vehicles": 223,
   "vehicles": {
     "현대자동차___GV60 스탠다드 2WD 19인치": {
       "type": "일반승용",
@@ -1136,6 +1136,879 @@
       "convNational": 970000,
       "battery": "리튬이온(49kWh)",
       "range": "(상온) 248km (저온) 227km"
+    },
+    "현대자동차___ELECTRIFIED G80(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "ELECTRIFIED G80(PNC)",
+      "national": 2750000,
+      "convNational": 540000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___GV60 스탠다드 2WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "GV60 스탠다드 2WD 19인치(PNC)",
+      "national": 2900000,
+      "convNational": 570000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___GV60 스탠다드 AWD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "GV60 스탠다드 AWD 19인치(PNC)",
+      "national": 2770000,
+      "convNational": 540000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___GV60 스탠다드 AWD 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "GV60 스탠다드 AWD 20인치(PNC)",
+      "national": 2660000,
+      "convNational": 520000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___ELECTRIFIED GV70 AWD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "ELECTRIFIED GV70 AWD 19인치(PNC)",
+      "national": 2660000,
+      "convNational": 520000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___ELECTRIFIED GV70 AWD 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "ELECTRIFIED GV70 AWD 20인치(PNC)",
+      "national": 2500000,
+      "convNational": 490000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___아이오닉6 N(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "아이오닉6 N(PNC)",
+      "national": 2760000,
+      "convNational": 500000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___아이오닉 9 항속형 2WD(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "아이오닉 9 항속형 2WD(PNC)",
+      "national": 2770000,
+      "convNational": 550000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___아이오닉 9 항속형 AWD(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "아이오닉 9 항속형 AWD(PNC)",
+      "national": 2790000,
+      "convNational": 540000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___아이오닉 9 성능형 AWD(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "아이오닉 9 성능형 AWD(PNC)",
+      "national": 2550000,
+      "convNational": 540000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___스타리아 리무진 일렉트릭 6인승(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "스타리아 리무진 일렉트릭 6인승(PNC)",
+      "national": 2340000,
+      "convNational": 460000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___스타리아 라운지 일렉트릭 7인승(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "스타리아 라운지 일렉트릭 7인승(PNC)",
+      "national": 2340000,
+      "convNational": 460000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉5 2WD 스탠다드 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉5 2WD 스탠다드 19인치(PNC)",
+      "national": 4930000,
+      "convNational": 970000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉5 2WD 롱레인지 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉5 2WD 롱레인지 19인치(PNC)",
+      "national": 5740000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉5 2WD 롱레인지 19인치 빌트인 캠 미적용(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉5 2WD 롱레인지 19인치 빌트인 캠 미적용(PNC)",
+      "national": 5770000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉5 AWD 롱레인지 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉5 AWD 롱레인지 19인치(PNC)",
+      "national": 5680000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉5 2WD 롱레인지 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉5 2WD 롱레인지 20인치(PNC)",
+      "national": 5690000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉5 2WD 롱레인지 N라인 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉5 2WD 롱레인지 N라인 20인치(PNC)",
+      "national": 5510000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉5 AWD 롱레인지 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉5 AWD 롱레인지 20인치(PNC)",
+      "national": 5420000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉5 AWD 롱레인지 N라인 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉5 AWD 롱레인지 N라인 20인치(PNC)",
+      "national": 5200000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉6 2WD 스탠다드 18인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉6 2WD 스탠다드 18인치(PNC)",
+      "national": 5700000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉6 2WD 롱레인지 18인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉6 2WD 롱레인지 18인치(PNC)",
+      "national": 5800000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉6 AWD 롱레인지 18인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉6 AWD 롱레인지 18인치(PNC)",
+      "national": 5800000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉6 2WD 롱레인지 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉6 2WD 롱레인지 20인치(PNC)",
+      "national": 5800000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉6 2WD 롱레인지 N라인 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉6 2WD 롱레인지 N라인 20인치(PNC)",
+      "national": 5800000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉6 AWD 롱레인지 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉6 AWD 롱레인지 20인치(PNC)",
+      "national": 5630000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___더 뉴 아이오닉6 AWD 롱레인지 N라인 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "현대자동차",
+      "model": "더 뉴 아이오닉6 AWD 롱레인지 N라인 20인치(PNC)",
+      "national": 5470000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV3 롱레인지 2WD 17인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV3 롱레인지 2WD 17인치(PNC)",
+      "national": 5650000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV3 롱레인지 2WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV3 롱레인지 2WD 19인치(PNC)",
+      "national": 5650000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV3 스탠다드 2WD(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV3 스탠다드 2WD(PNC)",
+      "national": 4790000,
+      "convNational": 940000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV3 롱레인지 4WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV3 롱레인지 4WD 19인치(PNC)",
+      "national": 5490000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV3 GT(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV3 GT(PNC)",
+      "national": 2530000,
+      "convNational": 500000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV4 롱레인지 2WD 17인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV4 롱레인지 2WD 17인치(PNC)",
+      "national": 5650000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV4 롱레인지 2WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV4 롱레인지 2WD 19인치(PNC)",
+      "national": 5650000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV4 스탠다드 2WD 17인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV4 스탠다드 2WD 17인치(PNC)",
+      "national": 5220000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV4 스탠다드 2WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV4 스탠다드 2WD 19인치(PNC)",
+      "national": 4910000,
+      "convNational": 960000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV4 롱레인지 4WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV4 롱레인지 4WD 19인치(PNC)",
+      "national": 5640000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV4 롱레인지 GTL 2WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV4 롱레인지 GTL 2WD 19인치(PNC)",
+      "national": 5650000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV4 GT(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV4 GT(PNC)",
+      "national": 2600000,
+      "convNational": 510000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV5 롱레인지 2WD(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV5 롱레인지 2WD(PNC)",
+      "national": 5620000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV5 롱레인지 4WD 18인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV5 롱레인지 4WD 18인치(PNC)",
+      "national": 5090000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV5 롱레인지 4WD 19인치 (PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV5 롱레인지 4WD 19인치 (PNC)",
+      "national": 5030000,
+      "convNational": 990000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV5 GT (PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV5 GT (PNC)",
+      "national": 2370000,
+      "convNational": 460000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV5 스탠다드 2WD 18인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV5 스탠다드 2WD 18인치(PNC)",
+      "national": 4660000,
+      "convNational": 910000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV5 스탠다드 2WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV5 스탠다드 2WD 19인치(PNC)",
+      "national": 4630000,
+      "convNational": 910000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___더뉴EV6 롱레인지 2WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "더뉴EV6 롱레인지 2WD 19인치(PNC)",
+      "national": 5800000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___더뉴EV6 롱레인지 2WD 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "더뉴EV6 롱레인지 2WD 20인치(PNC)",
+      "national": 5690000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___더뉴EV6 롱레인지 4WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "더뉴EV6 롱레인지 4WD 19인치(PNC)",
+      "national": 5710000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___더뉴EV6 롱레인지 4WD 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "더뉴EV6 롱레인지 4WD 20인치(PNC)",
+      "national": 5420000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV9 롱레인지 2WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV9 롱레인지 2WD 19인치(PNC)",
+      "national": 2750000,
+      "convNational": 540000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV9 롱레인지 2WD 20인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV9 롱레인지 2WD 20인치(PNC)",
+      "national": 2730000,
+      "convNational": 540000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV9 롱레인지 4WD 19인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV9 롱레인지 4WD 19인치(PNC)",
+      "national": 2590000,
+      "convNational": 510000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV9 롱레인지 4WD 21인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV9 롱레인지 4WD 21인치(PNC)",
+      "national": 2650000,
+      "convNational": 520000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV9 롱레인지 GTL 4WD 21인치(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV9 롱레인지 GTL 4WD 21인치(PNC)",
+      "national": 2570000,
+      "convNational": 500000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV9 GT(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV9 GT(PNC)",
+      "national": 2500000,
+      "convNational": 490000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___EV9 스탠다드(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "EV9 스탠다드(PNC)",
+      "national": 2420000,
+      "convNational": 470000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___PV5 패신저 5인승 롱레인지(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "PV5 패신저 5인승 롱레인지(PNC)",
+      "national": 4680000,
+      "convNational": 920000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___PV5 프라임 롱레인지(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "PV5 프라임 롱레인지(PNC)",
+      "national": 4490000,
+      "convNational": 880000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___PV5 패신저 5인승(1-2-2) 롱레인지(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "PV5 패신저 5인승(1-2-2) 롱레인지(PNC)",
+      "national": 4680000,
+      "convNational": 920000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___PV5 패신저 5인승(1-2-2 택시) 롱레인지(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "PV5 패신저 5인승(1-2-2 택시) 롱레인지(PNC)",
+      "national": 4680000,
+      "convNational": 920000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___PV5 패신저 7인승(2-2-3) 롱레인지(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "PV5 패신저 7인승(2-2-3) 롱레인지(PNC)",
+      "national": 4650000,
+      "convNational": 910000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___PV5 WAV(비용 지원)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "PV5 WAV(비용 지원)(PNC)",
+      "national": 4580000,
+      "convNational": 900000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___PV5 WAV(비용 미지원)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "PV5 WAV(비용 미지원)(PNC)",
+      "national": 6580000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "기아___더뉴EV6 스탠다드(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "기아",
+      "model": "더뉴EV6 스탠다드(PNC)",
+      "national": 5110000,
+      "convNational": 1000000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___MINI Aceman SE(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "MINI Aceman SE(PNC)",
+      "national": 4100000,
+      "convNational": 800000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___MINI Aceman E(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "MINI Aceman E(PNC)",
+      "national": 4100000,
+      "convNational": 800000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___MINI Countryman E(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "MINI Countryman E(PNC)",
+      "national": 2220000,
+      "convNational": 430000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___MINI Countryman SE ALL4(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "MINI Countryman SE ALL4(PNC)",
+      "national": 2080000,
+      "convNational": 410000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___i4 eDrive 40 LCI(21HD)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "i4 eDrive 40 LCI(21HD)(PNC)",
+      "national": 2490000,
+      "convNational": 490000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___i4 eDrive 40 LCI(61HD)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "i4 eDrive 40 LCI(61HD)(PNC)",
+      "national": 2610000,
+      "convNational": 510000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___i4 M60 LCI (71HD)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "i4 M60 LCI (71HD)(PNC)",
+      "national": 2380000,
+      "convNational": 470000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___i5 eDrive 40(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "i5 eDrive 40(PNC)",
+      "national": 2670000,
+      "convNational": 520000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___iX1 eDrive20 (11HM)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "iX1 eDrive20 (11HM)(PNC)",
+      "national": 2400000,
+      "convNational": 470000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___iX1 eDrive20(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "iX1 eDrive20(PNC)",
+      "national": 2170000,
+      "convNational": 420000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___iX1 xDrive30(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "iX1 xDrive30(PNC)",
+      "national": 1970000,
+      "convNational": 380000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___iX2 eDrive20 (71GN)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "iX2 eDrive20 (71GN)(PNC)",
+      "national": 2440000,
+      "convNational": 480000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___iX2 eDrive20(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "iX2 eDrive20(PNC)",
+      "national": 2190000,
+      "convNational": 430000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___iX3 50 xDrive(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "iX3 50 xDrive(PNC)",
+      "national": 2900000,
+      "convNational": 570000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___IX3 50 xDrive SE(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "IX3 50 xDrive SE(PNC)",
+      "national": 2900000,
+      "convNational": 570000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___MINI JCW Aceman E(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "MINI JCW Aceman E(PNC)",
+      "national": 2020000,
+      "convNational": 390000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___MINI JCW E(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "MINI JCW E(PNC)",
+      "national": 1960000,
+      "convNational": 380000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___MINI Cooper SE(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "MINI Cooper SE(PNC)",
+      "national": 4060000,
+      "convNational": 790000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___New MINI Countryman E(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "New MINI Countryman E(PNC)",
+      "national": 2430000,
+      "convNational": 480000,
+      "battery": "",
+      "range": ""
+    },
+    "BMW___New MINI Countryman SE ALL4(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "BMW",
+      "model": "New MINI Countryman SE ALL4(PNC)",
+      "national": 2300000,
+      "convNational": 450000,
+      "battery": "",
+      "range": ""
+    },
+    "테슬라코리아___Model 3 Performance(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "테슬라코리아",
+      "model": "Model 3 Performance(PNC)",
+      "national": 2050000,
+      "convNational": 400000,
+      "battery": "",
+      "range": ""
+    },
+    "테슬라코리아___Model 3 RWD (2027)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "테슬라코리아",
+      "model": "Model 3 RWD (2027)(PNC)",
+      "national": 2270000,
+      "convNational": 430000,
+      "battery": "",
+      "range": ""
+    },
+    "테슬라코리아___Model Y L AWD(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "테슬라코리아",
+      "model": "Model Y L AWD(PNC)",
+      "national": 2200000,
+      "convNational": 430000,
+      "battery": "",
+      "range": ""
+    },
+    "테슬라코리아___Model Y premium L AWD(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "테슬라코리아",
+      "model": "Model Y premium L AWD(PNC)",
+      "national": 2200000,
+      "convNational": 430000,
+      "battery": "",
+      "range": ""
+    },
+    "테슬라코리아___Model 3 Premium Long Range RWD(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "테슬라코리아",
+      "model": "Model 3 Premium Long Range RWD(PNC)",
+      "national": 2150000,
+      "convNational": 840000,
+      "battery": "",
+      "range": ""
+    },
+    "테슬라코리아___Model Y Premium RWD(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "테슬라코리아",
+      "model": "Model Y Premium RWD(PNC)",
+      "national": 1800000,
+      "convNational": 340000,
+      "battery": "",
+      "range": ""
+    },
+    "테슬라코리아___Model Y Premium Long Range AWD (2027)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "테슬라코리아",
+      "model": "Model Y Premium Long Range AWD (2027)(PNC)",
+      "national": 2200000,
+      "convNational": 430000,
+      "battery": "",
+      "range": ""
+    },
+    "케이지모빌리티___토레스 EVX 18인치(2026)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "케이지모빌리티",
+      "model": "토레스 EVX 18인치(2026)(PNC)",
+      "national": 3710000,
+      "convNational": 720000,
+      "battery": "",
+      "range": ""
+    },
+    "케이지모빌리티___토레스 EVX 20인치(2026)(PNC)": {
+      "type": "일반승용",
+      "manufacturer": "케이지모빌리티",
+      "model": "토레스 EVX 20인치(2026)(PNC)",
+      "national": 3640000,
+      "convNational": 710000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___캐스퍼 일렉트릭 크로스 17인치(PNC)": {
+      "type": "경·소형",
+      "manufacturer": "현대자동차",
+      "model": "캐스퍼 일렉트릭 크로스 17인치(PNC)",
+      "national": 4970000,
+      "convNational": 970000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___캐스퍼 일렉트릭 항속형 15인치(PNC)": {
+      "type": "경·소형",
+      "manufacturer": "현대자동차",
+      "model": "캐스퍼 일렉트릭 항속형 15인치(PNC)",
+      "national": 5000000,
+      "convNational": 980000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___캐스퍼 일렉트릭 항속형 17인치(PNC)": {
+      "type": "경·소형",
+      "manufacturer": "현대자동차",
+      "model": "캐스퍼 일렉트릭 항속형 17인치(PNC)",
+      "national": 5000000,
+      "convNational": 980000,
+      "battery": "",
+      "range": ""
+    },
+    "현대자동차___캐스퍼 일렉트릭 기본형 15인치(PNC)": {
+      "type": "경·소형",
+      "manufacturer": "현대자동차",
+      "model": "캐스퍼 일렉트릭 기본형 15인치(PNC)",
+      "national": 5000000,
+      "convNational": 980000,
+      "battery": "",
+      "range": ""
     }
   }
 }
