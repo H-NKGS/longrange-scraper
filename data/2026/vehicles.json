@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "timestamp": "2026-12-10T08:01:23.879Z",
+  "timestamp": "2026-12-18T00:41:26.929Z",
   "total_vehicles": 126,
   "vehicles": {
     "현대자동차___GV60 스탠다드 2WD 19인치": {
@@ -504,8 +504,8 @@
       "model": "Pv5 WAV(비용 미지원)",
       "national": 6480000,
       "convNational": 1000000,
-      "battery": "",
-      "range": ""
+      "battery": "리튬이온(71.2kWh)",
+      "range": "(상온) 345km (저온) 306km"
     },
     "기아___EV5 GT": {
       "type": "일반승용",
@@ -567,8 +567,8 @@
       "model": "PV5 패신저 5인승(1-2-2) 롱레인지",
       "national": 4580000,
       "convNational": 920000,
-      "battery": "",
-      "range": ""
+      "battery": ".",
+      "range": "."
     },
     "기아___PV5 패신저 7인승(2-2-3) 롱레인지": {
       "type": "일반승용",
@@ -576,8 +576,8 @@
       "model": "PV5 패신저 7인승(2-2-3) 롱레인지",
       "national": 4550000,
       "convNational": 910000,
-      "battery": "",
-      "range": ""
+      "battery": ".",
+      "range": "."
     },
     "기아___EV5 스탠다드 2WD 18인치": {
       "type": "일반승용",
@@ -603,8 +603,8 @@
       "model": "PV5 패신저 5인승 (1-2-2 택시) 롱레인지",
       "national": 4580000,
       "convNational": 920000,
-      "battery": ".",
-      "range": "."
+      "battery": "",
+      "range": ""
     },
     "기아___PV5 프라임 롱레인지": {
       "type": "일반승용",
@@ -756,8 +756,8 @@
       "model": "iX1 eDrive20 (11HM)",
       "national": 2350000,
       "convNational": 470000,
-      "battery": "",
-      "range": ""
+      "battery": "리튬이온(66.4kWh)",
+      "range": "(상온) 392km (저온) 328km"
     },
     "BMW___iX2 eDrive20 (71GN)": {
       "type": "일반승용",
@@ -765,8 +765,8 @@
       "model": "iX2 eDrive20 (71GN)",
       "national": 2390000,
       "convNational": 480000,
-      "battery": "",
-      "range": ""
+      "battery": "리튬이온(66.4kWh)",
+      "range": "(상온) 397km (저온) 328km"
     },
     "BMW___iX3 50 xDrive SE": {
       "type": "일반승용",
@@ -1107,8 +1107,8 @@
       "model": "캐스퍼 일렉트릭 항속형 17인치(라운지포함)",
       "national": 4900000,
       "convNational": 980000,
-      "battery": "리튬이온(49kWh)",
-      "range": "(상온) 295km (저온) 245km"
+      "battery": "",
+      "range": ""
     },
     "현대자동차___캐스퍼 일렉트릭 항속형 15인치": {
       "type": "경·소형",
