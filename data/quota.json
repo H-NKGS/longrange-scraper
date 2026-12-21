@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T04:21:26.130Z",
+  "timestamp": "2026-12-21T04:31:20.789Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -3523,12 +3523,12 @@
           "registered_corporate": 10,
           "registered_taxi": 9,
           "registered_general": 283,
-          "delivered_total": 428,
+          "delivered_total": 429,
           "delivered_priority": 131,
-          "delivered_corporate": 9,
+          "delivered_corporate": 10,
           "delivered_taxi": 9,
           "delivered_general": 279,
-          "remaining_total": 300,
+          "remaining_total": 299,
           "remaining_priority": 0,
           "remaining_corporate": 0,
           "remaining_taxi": 5,
@@ -4498,14 +4498,14 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 69658,
+          "registered_total": 69657,
           "registered_priority": 36,
           "registered_corporate": 67157,
-          "registered_taxi": 1071,
+          "registered_taxi": 1070,
           "registered_general": 1394,
-          "delivered_total": 61473,
+          "delivered_total": 61475,
           "delivered_priority": 24,
-          "delivered_corporate": 59549,
+          "delivered_corporate": 59551,
           "delivered_taxi": 808,
           "delivered_general": 1092,
           "remaining_total": 0,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28908,
-          "selected_total": 63599,
+          "selected_total": 63598,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-21T04:21:26.097Z"
+      "timestamp": "2026-12-21T04:31:20.733Z"
     }
   ]
 }
