@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "lastUpdated": "2026. 12. 21. PM 6:21:17 KST",
+  "lastUpdated": "2026. 12. 21. PM 6:31:19 KST",
   "regions": {
     "1100": {
       "name": "서울특별시",
@@ -1490225,9 +1490225,9 @@
             "general": 1393
           },
           "delivered": {
-            "total": 61535,
+            "total": 61536,
             "priority": 24,
-            "corporate": 59610,
+            "corporate": 59611,
             "taxi": 808,
             "general": 1093
           },
