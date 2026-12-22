@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "timestamp": "2026-12-22T01:21:17.936Z",
+  "timestamp": "2026-12-22T01:31:17.116Z",
   "total_regions": 161,
   "success_count": 161,
   "failed_count": 0,
@@ -1021,7 +1021,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "부산",
@@ -2039,7 +2039,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "대구",
@@ -3025,7 +3025,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "인천",
@@ -4019,7 +4019,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "광주",
@@ -5037,7 +5037,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z",
+      "timestamp": "2026-12-22T01:31:17.116Z",
       "convLocalExceptions": {
         "테슬라코리아___Model Y premium L AWD": 640000
       }
@@ -6034,7 +6034,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "울산",
@@ -7044,7 +7044,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "세종",
@@ -8838,7 +8838,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -10632,7 +10632,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -11626,7 +11626,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -11880,6 +11880,222 @@
           "national": 2290000,
           "local": 830000,
           "total": 3120000
+        },
+        "현대자동차___ELECTRIFIED G80(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "ELECTRIFIED G80(PNC)",
+          "national": 2750000,
+          "local": 1000000,
+          "total": 3750000
+        },
+        "현대자동차___GV60 스탠다드 2WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "GV60 스탠다드 2WD 19인치(PNC)",
+          "national": 2900000,
+          "local": 1060000,
+          "total": 3960000
+        },
+        "현대자동차___GV60 스탠다드 AWD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "GV60 스탠다드 AWD 19인치(PNC)",
+          "national": 2770000,
+          "local": 1010000,
+          "total": 3780000
+        },
+        "현대자동차___GV60 스탠다드 AWD 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "GV60 스탠다드 AWD 20인치(PNC)",
+          "national": 2660000,
+          "local": 970000,
+          "total": 3630000
+        },
+        "현대자동차___ELECTRIFIED GV70 AWD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "ELECTRIFIED GV70 AWD 19인치(PNC)",
+          "national": 2660000,
+          "local": 970000,
+          "total": 3630000
+        },
+        "현대자동차___ELECTRIFIED GV70 AWD 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "ELECTRIFIED GV70 AWD 20인치(PNC)",
+          "national": 2500000,
+          "local": 910000,
+          "total": 3410000
+        },
+        "현대자동차___아이오닉6 N(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "아이오닉6 N(PNC)",
+          "national": 2760000,
+          "local": 1010000,
+          "total": 3770000
+        },
+        "현대자동차___아이오닉 9 항속형 2WD(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "아이오닉 9 항속형 2WD(PNC)",
+          "national": 2770000,
+          "local": 1010000,
+          "total": 3780000
+        },
+        "현대자동차___아이오닉 9 항속형 AWD(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "아이오닉 9 항속형 AWD(PNC)",
+          "national": 2790000,
+          "local": 1020000,
+          "total": 3810000
+        },
+        "현대자동차___아이오닉 9 성능형 AWD(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "아이오닉 9 성능형 AWD(PNC)",
+          "national": 2550000,
+          "local": 930000,
+          "total": 3480000
+        },
+        "현대자동차___스타리아 리무진 일렉트릭 6인승(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "스타리아 리무진 일렉트릭 6인승(PNC)",
+          "national": 2340000,
+          "local": 850000,
+          "total": 3190000
+        },
+        "현대자동차___스타리아 라운지 일렉트릭 7인승(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "스타리아 라운지 일렉트릭 7인승(PNC)",
+          "national": 2340000,
+          "local": 850000,
+          "total": 3190000
+        },
+        "현대자동차___더 뉴 아이오닉5 2WD 스탠다드 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉5 2WD 스탠다드 19인치(PNC)",
+          "national": 4930000,
+          "local": 1800000,
+          "total": 6730000
+        },
+        "현대자동차___더 뉴 아이오닉5 2WD 롱레인지 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉5 2WD 롱레인지 19인치(PNC)",
+          "national": 5740000,
+          "local": 2100000,
+          "total": 7840000
+        },
+        "현대자동차___더 뉴 아이오닉5 2WD 롱레인지 19인치 빌트인 캠 미적용(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉5 2WD 롱레인지 19인치 빌트인 캠 미적용(PNC)",
+          "national": 5770000,
+          "local": 2110000,
+          "total": 7880000
+        },
+        "현대자동차___더 뉴 아이오닉5 AWD 롱레인지 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉5 AWD 롱레인지 19인치(PNC)",
+          "national": 5680000,
+          "local": 2080000,
+          "total": 7760000
+        },
+        "현대자동차___더 뉴 아이오닉5 2WD 롱레인지 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉5 2WD 롱레인지 20인치(PNC)",
+          "national": 5690000,
+          "local": 2080000,
+          "total": 7770000
+        },
+        "현대자동차___더 뉴 아이오닉5 2WD 롱레인지 N라인 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉5 2WD 롱레인지 N라인 20인치(PNC)",
+          "national": 5510000,
+          "local": 2020000,
+          "total": 7530000
+        },
+        "현대자동차___더 뉴 아이오닉5 AWD 롱레인지 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉5 AWD 롱레인지 20인치(PNC)",
+          "national": 5420000,
+          "local": 1980000,
+          "total": 7400000
+        },
+        "현대자동차___더 뉴 아이오닉5 AWD 롱레인지 N라인 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉5 AWD 롱레인지 N라인 20인치(PNC)",
+          "national": 5200000,
+          "local": 1900000,
+          "total": 7100000
+        },
+        "현대자동차___더 뉴 아이오닉6 2WD 스탠다드 18인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉6 2WD 스탠다드 18인치(PNC)",
+          "national": 5700000,
+          "local": 2090000,
+          "total": 7790000
+        },
+        "현대자동차___더 뉴 아이오닉6 2WD 롱레인지 18인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉6 2WD 롱레인지 18인치(PNC)",
+          "national": 5800000,
+          "local": 2120000,
+          "total": 7920000
+        },
+        "현대자동차___더 뉴 아이오닉6 AWD 롱레인지 18인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉6 AWD 롱레인지 18인치(PNC)",
+          "national": 5800000,
+          "local": 2120000,
+          "total": 7920000
+        },
+        "현대자동차___더 뉴 아이오닉6 2WD 롱레인지 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉6 2WD 롱레인지 20인치(PNC)",
+          "national": 5800000,
+          "local": 2120000,
+          "total": 7920000
+        },
+        "현대자동차___더 뉴 아이오닉6 2WD 롱레인지 N라인 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉6 2WD 롱레인지 N라인 20인치(PNC)",
+          "national": 5800000,
+          "local": 2120000,
+          "total": 7920000
+        },
+        "현대자동차___더 뉴 아이오닉6 AWD 롱레인지 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉6 AWD 롱레인지 20인치(PNC)",
+          "national": 5630000,
+          "local": 2060000,
+          "total": 7690000
+        },
+        "현대자동차___더 뉴 아이오닉6 AWD 롱레인지 N라인 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "현대자동차",
+          "model": "더 뉴 아이오닉6 AWD 롱레인지 N라인 20인치(PNC)",
+          "national": 5470000,
+          "local": 2000000,
+          "total": 7470000
         },
         "기아___EV9 롱레인지 2WD 19인치": {
           "type": "일반승용",
@@ -12177,6 +12393,302 @@
           "local": 1600000,
           "total": 5990000
         },
+        "기아___EV3 롱레인지 2WD 17인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV3 롱레인지 2WD 17인치(PNC)",
+          "national": 5650000,
+          "local": 2070000,
+          "total": 7720000
+        },
+        "기아___EV3 롱레인지 2WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV3 롱레인지 2WD 19인치(PNC)",
+          "national": 5650000,
+          "local": 2070000,
+          "total": 7720000
+        },
+        "기아___EV3 스탠다드 2WD(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV3 스탠다드 2WD(PNC)",
+          "national": 4790000,
+          "local": 1750000,
+          "total": 6540000
+        },
+        "기아___EV3 롱레인지 4WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV3 롱레인지 4WD 19인치(PNC)",
+          "national": 5490000,
+          "local": 2010000,
+          "total": 7500000
+        },
+        "기아___EV3 GT(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV3 GT(PNC)",
+          "national": 2530000,
+          "local": 920000,
+          "total": 3450000
+        },
+        "기아___EV4 롱레인지 2WD 17인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV4 롱레인지 2WD 17인치(PNC)",
+          "national": 5650000,
+          "local": 2070000,
+          "total": 7720000
+        },
+        "기아___EV4 롱레인지 2WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV4 롱레인지 2WD 19인치(PNC)",
+          "national": 5650000,
+          "local": 2070000,
+          "total": 7720000
+        },
+        "기아___EV4 스탠다드 2WD 17인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV4 스탠다드 2WD 17인치(PNC)",
+          "national": 5220000,
+          "local": 1910000,
+          "total": 7130000
+        },
+        "기아___EV4 스탠다드 2WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV4 스탠다드 2WD 19인치(PNC)",
+          "national": 4910000,
+          "local": 1800000,
+          "total": 6710000
+        },
+        "기아___EV4 롱레인지 4WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV4 롱레인지 4WD 19인치(PNC)",
+          "national": 5640000,
+          "local": 2060000,
+          "total": 7700000
+        },
+        "기아___EV4 롱레인지 GTL 2WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV4 롱레인지 GTL 2WD 19인치(PNC)",
+          "national": 5650000,
+          "local": 2070000,
+          "total": 7720000
+        },
+        "기아___EV4 GT(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV4 GT(PNC)",
+          "national": 2600000,
+          "local": 950000,
+          "total": 3550000
+        },
+        "기아___EV5 롱레인지 2WD(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV5 롱레인지 2WD(PNC)",
+          "national": 5620000,
+          "local": 2060000,
+          "total": 7680000
+        },
+        "기아___EV5 롱레인지 4WD 18인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV5 롱레인지 4WD 18인치(PNC)",
+          "national": 5090000,
+          "local": 1860000,
+          "total": 6950000
+        },
+        "기아___EV5 롱레인지 4WD 19인치 (PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV5 롱레인지 4WD 19인치 (PNC)",
+          "national": 5030000,
+          "local": 1840000,
+          "total": 6870000
+        },
+        "기아___EV5 GT (PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV5 GT (PNC)",
+          "national": 2370000,
+          "local": 860000,
+          "total": 3230000
+        },
+        "기아___EV5 스탠다드 2WD 18인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV5 스탠다드 2WD 18인치(PNC)",
+          "national": 4660000,
+          "local": 1700000,
+          "total": 6360000
+        },
+        "기아___EV5 스탠다드 2WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV5 스탠다드 2WD 19인치(PNC)",
+          "national": 4630000,
+          "local": 1690000,
+          "total": 6320000
+        },
+        "기아___더뉴EV6 롱레인지 2WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "더뉴EV6 롱레인지 2WD 19인치(PNC)",
+          "national": 5800000,
+          "local": 2120000,
+          "total": 7920000
+        },
+        "기아___더뉴EV6 롱레인지 2WD 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "더뉴EV6 롱레인지 2WD 20인치(PNC)",
+          "national": 5690000,
+          "local": 2080000,
+          "total": 7770000
+        },
+        "기아___더뉴EV6 롱레인지 4WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "더뉴EV6 롱레인지 4WD 19인치(PNC)",
+          "national": 5710000,
+          "local": 2090000,
+          "total": 7800000
+        },
+        "기아___더뉴EV6 롱레인지 4WD 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "더뉴EV6 롱레인지 4WD 20인치(PNC)",
+          "national": 5420000,
+          "local": 1980000,
+          "total": 7400000
+        },
+        "기아___EV9 롱레인지 2WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV9 롱레인지 2WD 19인치(PNC)",
+          "national": 2750000,
+          "local": 1000000,
+          "total": 3750000
+        },
+        "기아___EV9 롱레인지 2WD 20인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV9 롱레인지 2WD 20인치(PNC)",
+          "national": 2730000,
+          "local": 1000000,
+          "total": 3730000
+        },
+        "기아___EV9 롱레인지 4WD 19인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV9 롱레인지 4WD 19인치(PNC)",
+          "national": 2590000,
+          "local": 940000,
+          "total": 3530000
+        },
+        "기아___EV9 롱레인지 4WD 21인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV9 롱레인지 4WD 21인치(PNC)",
+          "national": 2650000,
+          "local": 970000,
+          "total": 3620000
+        },
+        "기아___EV9 롱레인지 GTL 4WD 21인치(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV9 롱레인지 GTL 4WD 21인치(PNC)",
+          "national": 2570000,
+          "local": 940000,
+          "total": 3510000
+        },
+        "기아___EV9 GT(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV9 GT(PNC)",
+          "national": 2500000,
+          "local": 910000,
+          "total": 3410000
+        },
+        "기아___EV9 스탠다드(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "EV9 스탠다드(PNC)",
+          "national": 2420000,
+          "local": 880000,
+          "total": 3300000
+        },
+        "기아___PV5 패신저 5인승 롱레인지(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "PV5 패신저 5인승 롱레인지(PNC)",
+          "national": 4680000,
+          "local": 1710000,
+          "total": 6390000
+        },
+        "기아___PV5 프라임 롱레인지(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "PV5 프라임 롱레인지(PNC)",
+          "national": 4490000,
+          "local": 1640000,
+          "total": 6130000
+        },
+        "기아___PV5 패신저 5인승(1-2-2) 롱레인지(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "PV5 패신저 5인승(1-2-2) 롱레인지(PNC)",
+          "national": 4680000,
+          "local": 1710000,
+          "total": 6390000
+        },
+        "기아___PV5 패신저 5인승(1-2-2 택시) 롱레인지(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "PV5 패신저 5인승(1-2-2 택시) 롱레인지(PNC)",
+          "national": 4680000,
+          "local": 1710000,
+          "total": 6390000
+        },
+        "기아___PV5 패신저 7인승(2-2-3) 롱레인지(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "PV5 패신저 7인승(2-2-3) 롱레인지(PNC)",
+          "national": 4650000,
+          "local": 1700000,
+          "total": 6350000
+        },
+        "기아___PV5 WAV(비용 지원)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "PV5 WAV(비용 지원)(PNC)",
+          "national": 4580000,
+          "local": 1670000,
+          "total": 6250000
+        },
+        "기아___PV5 WAV(비용 미지원)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "PV5 WAV(비용 미지원)(PNC)",
+          "national": 6580000,
+          "local": 2410000,
+          "total": 8990000
+        },
+        "기아___더뉴EV6 스탠다드(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "기아",
+          "model": "더뉴EV6 스탠다드(PNC)",
+          "national": 5110000,
+          "local": 1870000,
+          "total": 6980000
+        },
         "BMW___MINI Cooper SE": {
           "type": "일반승용",
           "manufacturer": "BMW",
@@ -12337,6 +12849,166 @@
           "local": 820000,
           "total": 3070000
         },
+        "BMW___MINI Aceman SE(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "MINI Aceman SE(PNC)",
+          "national": 4100000,
+          "local": 1500000,
+          "total": 5600000
+        },
+        "BMW___MINI Aceman E(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "MINI Aceman E(PNC)",
+          "national": 4100000,
+          "local": 1500000,
+          "total": 5600000
+        },
+        "BMW___MINI Countryman E(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "MINI Countryman E(PNC)",
+          "national": 2220000,
+          "local": 810000,
+          "total": 3030000
+        },
+        "BMW___MINI Countryman SE ALL4(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "MINI Countryman SE ALL4(PNC)",
+          "national": 2080000,
+          "local": 760000,
+          "total": 2840000
+        },
+        "BMW___i4 eDrive 40 LCI(21HD)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "i4 eDrive 40 LCI(21HD)(PNC)",
+          "national": 2490000,
+          "local": 910000,
+          "total": 3400000
+        },
+        "BMW___i4 eDrive 40 LCI(61HD)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "i4 eDrive 40 LCI(61HD)(PNC)",
+          "national": 2610000,
+          "local": 950000,
+          "total": 3560000
+        },
+        "BMW___i4 M60 LCI (71HD)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "i4 M60 LCI (71HD)(PNC)",
+          "national": 2380000,
+          "local": 870000,
+          "total": 3250000
+        },
+        "BMW___i5 eDrive 40(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "i5 eDrive 40(PNC)",
+          "national": 2670000,
+          "local": 970000,
+          "total": 3640000
+        },
+        "BMW___iX1 eDrive20 (11HM)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "iX1 eDrive20 (11HM)(PNC)",
+          "national": 2400000,
+          "local": 880000,
+          "total": 3280000
+        },
+        "BMW___iX1 eDrive20(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "iX1 eDrive20(PNC)",
+          "national": 2170000,
+          "local": 790000,
+          "total": 2960000
+        },
+        "BMW___iX1 xDrive30(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "iX1 xDrive30(PNC)",
+          "national": 1970000,
+          "local": 720000,
+          "total": 2690000
+        },
+        "BMW___iX2 eDrive20 (71GN)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "iX2 eDrive20 (71GN)(PNC)",
+          "national": 2440000,
+          "local": 890000,
+          "total": 3330000
+        },
+        "BMW___iX2 eDrive20(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "iX2 eDrive20(PNC)",
+          "national": 2190000,
+          "local": 800000,
+          "total": 2990000
+        },
+        "BMW___iX3 50 xDrive(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "iX3 50 xDrive(PNC)",
+          "national": 2900000,
+          "local": 1060000,
+          "total": 3960000
+        },
+        "BMW___IX3 50 xDrive SE(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "IX3 50 xDrive SE(PNC)",
+          "national": 2900000,
+          "local": 1060000,
+          "total": 3960000
+        },
+        "BMW___MINI JCW Aceman E(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "MINI JCW Aceman E(PNC)",
+          "national": 2020000,
+          "local": 740000,
+          "total": 2760000
+        },
+        "BMW___MINI JCW E(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "MINI JCW E(PNC)",
+          "national": 1960000,
+          "local": 710000,
+          "total": 2670000
+        },
+        "BMW___MINI Cooper SE(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "MINI Cooper SE(PNC)",
+          "national": 4060000,
+          "local": 1480000,
+          "total": 5540000
+        },
+        "BMW___New MINI Countryman E(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "New MINI Countryman E(PNC)",
+          "national": 2430000,
+          "local": 890000,
+          "total": 3320000
+        },
+        "BMW___New MINI Countryman SE ALL4(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "BMW",
+          "model": "New MINI Countryman SE ALL4(PNC)",
+          "national": 2300000,
+          "local": 840000,
+          "total": 3140000
+        },
         "테슬라코리아___Model 3 Performance": {
           "type": "일반승용",
           "manufacturer": "테슬라코리아",
@@ -12433,6 +13105,62 @@
           "local": 780000,
           "total": 2930000
         },
+        "테슬라코리아___Model 3 Performance(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "테슬라코리아",
+          "model": "Model 3 Performance(PNC)",
+          "national": 2050000,
+          "local": 750000,
+          "total": 2800000
+        },
+        "테슬라코리아___Model 3 RWD (2027)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "테슬라코리아",
+          "model": "Model 3 RWD (2027)(PNC)",
+          "national": 2270000,
+          "local": 830000,
+          "total": 3100000
+        },
+        "테슬라코리아___Model Y L AWD(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "테슬라코리아",
+          "model": "Model Y L AWD(PNC)",
+          "national": 2200000,
+          "local": 800000,
+          "total": 3000000
+        },
+        "테슬라코리아___Model Y premium L AWD(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "테슬라코리아",
+          "model": "Model Y premium L AWD(PNC)",
+          "national": 2200000,
+          "local": 800000,
+          "total": 3000000
+        },
+        "테슬라코리아___Model 3 Premium Long Range RWD(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "테슬라코리아",
+          "model": "Model 3 Premium Long Range RWD(PNC)",
+          "national": 2150000,
+          "local": 780000,
+          "total": 2930000
+        },
+        "테슬라코리아___Model Y Premium RWD(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "테슬라코리아",
+          "model": "Model Y Premium RWD(PNC)",
+          "national": 1800000,
+          "local": 660000,
+          "total": 2460000
+        },
+        "테슬라코리아___Model Y Premium Long Range AWD (2027)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "테슬라코리아",
+          "model": "Model Y Premium Long Range AWD (2027)(PNC)",
+          "national": 2200000,
+          "local": 800000,
+          "total": 3000000
+        },
         "메르세데스벤츠코리아___EQB 300 4MATIC(Facelift)": {
           "type": "일반승용",
           "manufacturer": "메르세데스벤츠코리아",
@@ -12520,6 +13248,22 @@
           "national": 3540000,
           "local": 1290000,
           "total": 4830000
+        },
+        "케이지모빌리티___토레스 EVX 18인치(2026)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "케이지모빌리티",
+          "model": "토레스 EVX 18인치(2026)(PNC)",
+          "national": 3710000,
+          "local": 1360000,
+          "total": 5070000
+        },
+        "케이지모빌리티___토레스 EVX 20인치(2026)(PNC)": {
+          "type": "일반승용",
+          "manufacturer": "케이지모빌리티",
+          "model": "토레스 EVX 20인치(2026)(PNC)",
+          "national": 3640000,
+          "local": 1330000,
+          "total": 4970000
         },
         "폴스타오토모티브코리아___Polestar 4 Coupe Rear Motor": {
           "type": "일반승용",
@@ -12640,11 +13384,43 @@
           "national": 4870000,
           "local": 1780000,
           "total": 6650000
+        },
+        "현대자동차___캐스퍼 일렉트릭 크로스 17인치(PNC)": {
+          "type": "경·소형",
+          "manufacturer": "현대자동차",
+          "model": "캐스퍼 일렉트릭 크로스 17인치(PNC)",
+          "national": 4970000,
+          "local": 1820000,
+          "total": 6790000
+        },
+        "현대자동차___캐스퍼 일렉트릭 항속형 15인치(PNC)": {
+          "type": "경·소형",
+          "manufacturer": "현대자동차",
+          "model": "캐스퍼 일렉트릭 항속형 15인치(PNC)",
+          "national": 5000000,
+          "local": 1830000,
+          "total": 6830000
+        },
+        "현대자동차___캐스퍼 일렉트릭 항속형 17인치(PNC)": {
+          "type": "경·소형",
+          "manufacturer": "현대자동차",
+          "model": "캐스퍼 일렉트릭 항속형 17인치(PNC)",
+          "national": 5000000,
+          "local": 1830000,
+          "total": 6830000
+        },
+        "현대자동차___캐스퍼 일렉트릭 기본형 15인치(PNC)": {
+          "type": "경·소형",
+          "manufacturer": "현대자동차",
+          "model": "캐스퍼 일렉트릭 기본형 15인치(PNC)",
+          "national": 5000000,
+          "local": 1830000,
+          "total": 6830000
         }
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -13630,7 +14406,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -14648,7 +15424,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z",
+      "timestamp": "2026-12-22T01:31:17.116Z",
       "convLocalExceptions": {
         "테슬라코리아___Model Y Premium Long Range AWD (2027)": 640000
       }
@@ -15645,7 +16421,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -16663,7 +17439,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -17673,7 +18449,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -18691,7 +19467,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -19709,7 +20485,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -20655,7 +21431,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -21657,7 +22433,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -22675,7 +23451,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -23693,7 +24469,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -24583,7 +25359,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -25529,7 +26305,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -26507,7 +27283,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -28301,7 +29077,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -29319,7 +30095,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -30337,7 +31113,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -31347,7 +32123,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -32333,7 +33109,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -33327,7 +34103,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -35121,7 +35897,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -36139,7 +36915,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -37141,7 +37917,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -38087,7 +38863,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z",
+      "timestamp": "2026-12-22T01:31:17.116Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive": 1100000,
         "BMW___iX1 eDrive20 (11HM)": 940000,
@@ -39078,7 +39854,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -40080,7 +40856,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경기",
@@ -40970,7 +41746,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z",
+      "timestamp": "2026-12-22T01:31:17.116Z",
       "convLocalExceptions": {
         "BMW___iX1 eDrive20 (11HM)": 780000,
         "BMW___iX2 eDrive20 (71GN)": 790000
@@ -41864,7 +42640,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -42810,7 +43586,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -43788,7 +44564,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -44678,7 +45454,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -45664,7 +46440,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -46554,7 +47330,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -47556,7 +48332,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -48574,7 +49350,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -49432,7 +50208,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z",
+      "timestamp": "2026-12-22T01:31:17.116Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive": 1370000
       }
@@ -50413,7 +51189,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -51359,7 +52135,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -52377,7 +53153,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -53267,7 +54043,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -54245,7 +55021,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -55239,7 +56015,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -56257,7 +57033,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -57259,7 +58035,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -58245,7 +59021,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "강원",
@@ -59247,7 +60023,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -60265,7 +61041,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -61251,7 +62027,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -62141,7 +62917,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -63143,7 +63919,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -64161,7 +64937,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -65179,7 +65955,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -66197,7 +66973,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -67183,7 +67959,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -68201,7 +68977,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -69147,7 +69923,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -70037,7 +70813,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -70983,7 +71759,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -71873,7 +72649,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -72875,7 +73651,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -73861,7 +74637,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -74807,7 +75583,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -75801,7 +76577,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -76803,7 +77579,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -77693,7 +78469,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -78583,7 +79359,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -79569,7 +80345,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -80587,7 +81363,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -81573,7 +82349,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -82463,7 +83239,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -83465,7 +84241,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -84451,7 +85227,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -85437,7 +86213,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -86327,7 +87103,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -87313,7 +88089,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -88331,7 +89107,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -89317,7 +90093,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -90207,7 +90983,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -91209,7 +91985,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -92067,7 +92843,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -93069,7 +93845,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -94015,7 +94791,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -95001,7 +95777,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전북",
@@ -95987,7 +96763,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -96973,7 +97749,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -97991,7 +98767,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -98937,7 +99713,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -99923,7 +100699,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -100917,7 +101693,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -101807,7 +102583,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -103601,7 +104377,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -104547,7 +105323,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -105437,7 +106213,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -106431,7 +107207,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z",
+      "timestamp": "2026-12-22T01:31:17.116Z",
       "convLocalExceptions": {
         "기아___PV5 패신저 5인승(1-2-2) 롱레인지": 6870000,
         "기아___PV5 패신저 7인승(2-2-3) 롱레인지": 6820000,
@@ -107385,7 +108161,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -108275,7 +109051,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -109277,7 +110053,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -110271,7 +111047,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -111289,7 +112065,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -112275,7 +113051,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -113165,7 +113941,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -114055,7 +114831,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -115041,7 +115817,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -115987,7 +116763,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -116989,7 +117765,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "전남",
@@ -117975,7 +118751,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -118865,7 +119641,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -119755,7 +120531,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -120741,7 +121517,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -121759,7 +122535,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -122745,7 +123521,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -123763,7 +124539,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -124781,7 +125557,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -125775,7 +126551,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -126793,7 +127569,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -127795,7 +128571,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -128685,7 +129461,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -129679,7 +130455,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -130697,7 +131473,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -131691,7 +132467,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -132637,7 +133413,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -133527,7 +134303,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -134417,7 +135193,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -135435,7 +136211,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -136325,7 +137101,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -137327,7 +138103,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -138345,7 +139121,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경북",
@@ -139363,7 +140139,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -141157,7 +141933,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -142159,7 +142935,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -143177,7 +143953,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -144195,7 +144971,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -145173,7 +145949,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -146159,7 +146935,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -147177,7 +147953,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -148195,7 +148971,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -149189,7 +149965,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -150175,7 +150951,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -151065,7 +151841,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -152083,7 +152859,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -153085,7 +153861,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -154103,7 +154879,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -155049,7 +155825,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -156035,7 +156811,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -156925,7 +157701,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "경남",
@@ -157943,7 +158719,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "제주",
@@ -158953,7 +159729,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "공단",
@@ -159931,7 +160707,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충북",
@@ -160949,7 +161725,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     },
     {
       "parentName": "충남",
@@ -161967,7 +162743,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T01:21:17.936Z"
+      "timestamp": "2026-12-22T01:31:17.116Z"
     }
   ]
 }
