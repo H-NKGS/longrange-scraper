@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T06:01:20.892Z",
+  "timestamp": "2026-12-22T06:11:19.166Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -298,8 +298,8 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 909,
-          "registered_total": 976,
-          "registered_priority": 284,
+          "registered_total": 975,
+          "registered_priority": 283,
           "registered_corporate": 4,
           "registered_taxi": 40,
           "registered_general": 648,
@@ -313,7 +313,7 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 302,
-          "selected_total": 930,
+          "selected_total": 929,
           "selectedRemaining_total": 0,
           "note": "★★하반기 추경에 따른 신청 승용 마감(2026년 9월 14일 오전 10시 10분)★★&#xa; 해당 추경에 따른 전기자동차 승용 신청접수는 신청번호 1058번부터 시작입니다.&#xa; (2026년 9월 15일 기준) 총 90대 대상자 선정 완료&#xa; [지원가능확인]단계 -> 대상자 선정 대기(선정된 대상자 중 취소분 발생 시 대기1번부터 선정)&#xa; [자격부여]단계 -> 대기 참여하고자 할 경우 [지원가능확인]요청하여 주시기 바랍니다.&#xa; ※ 2026년 9월 17일 18:00 기준 37대 대기&#xa; &#xa; 하반기 추경에 따른 신청 일정(승용, 화물)&#xa; - 승용: 2026년 9월 14일 오전 10시 (108대)"
         },
@@ -410,11 +410,11 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 165,
-          "registered_total": 2536,
+          "registered_total": 2535,
           "registered_priority": 877,
           "registered_corporate": 38,
           "registered_taxi": 62,
-          "registered_general": 1559,
+          "registered_general": 1558,
           "delivered_total": 2319,
           "delivered_priority": 820,
           "delivered_corporate": 35,
@@ -774,11 +774,11 @@
           "quota_corporate": 0,
           "quota_taxi": 43,
           "quota_general": 1510,
-          "registered_total": 1904,
+          "registered_total": 1903,
           "registered_priority": 641,
           "registered_corporate": 32,
           "registered_taxi": 45,
-          "registered_general": 1186,
+          "registered_general": 1185,
           "delivered_total": 1638,
           "delivered_priority": 549,
           "delivered_corporate": 29,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-22T06:01:20.835Z"
+      "timestamp": "2026-12-22T06:11:19.111Z"
     }
   ]
 }
