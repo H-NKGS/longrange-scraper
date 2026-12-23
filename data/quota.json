@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T01:41:16.550Z",
+  "timestamp": "2026-12-23T01:51:16.504Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -2258,11 +2258,11 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 234,
-          "registered_total": 417,
-          "registered_priority": 90,
+          "registered_total": 398,
+          "registered_priority": 85,
           "registered_corporate": 9,
-          "registered_taxi": 20,
-          "registered_general": 298,
+          "registered_taxi": 18,
+          "registered_general": 286,
           "delivered_total": 254,
           "delivered_priority": 41,
           "delivered_corporate": 7,
@@ -2273,7 +2273,7 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 37,
-          "selected_total": 417,
+          "selected_total": 398,
           "selectedRemaining_total": 0,
           "note": "☆ 접 수 : 2026. 10. 12.(월) 10:00~18:00&#xa; ☆ 지원가능확인요청일 : 2026. 10. 14.(수) 16:00 ~&#xa; ☆사업물량은 15대(일반 14대, 공공기관 1대) &#xa; ☆대상자선정방식 : 출고,등록순(지원시스템 지원가능확인요청 순)"
         },
@@ -2342,11 +2342,11 @@
           "quota_corporate": 0,
           "quota_taxi": 32,
           "quota_general": 844,
-          "registered_total": 1374,
-          "registered_priority": 191,
+          "registered_total": 1369,
+          "registered_priority": 190,
           "registered_corporate": 20,
           "registered_taxi": 71,
-          "registered_general": 1092,
+          "registered_general": 1088,
           "delivered_total": 981,
           "delivered_priority": 123,
           "delivered_corporate": 15,
@@ -2357,7 +2357,7 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 56,
-          "selected_total": 1374,
+          "selected_total": 1369,
           "selectedRemaining_total": 0,
           "note": "※※※※ 민간(접수종료) ※※※※&#xa; ※※※※ 조달청통해 구입하는 공공기관(접수 전에 꼭 담당자가에게 사전 협의부탁드립니다. 예산 소진 시 지급 불가) ※※※※&#xa; &#xa; 1. 하반기 보급물량(시스템상 ’추경1차‘) &#xa;   1) 전기승용 : 300대(일반·우선순위·택시 물량을 구분하지 않고 통합하여 대상자 선정)&#xa;   2) 전기화물 : 50대(일반·우선순위·택배 물량을 구분하지 않고 통합하여 대상자 선정)&#xa;   3) 전기승합 : 4대(일반 3, 어린이통학용 1)&#xa;   ※ 택시는 택시 물량으로, 택배는 택배 물량으로 신청해야 추가보조금 지급 가능&#xa;   ※ 차종별 보조금 차등 지원 및 추가 지원 여부에 따라 보급물량은 변동될 수 있음&#xa;   ※ 예산 소진 시 조기 마감&#xa;   ※ 신청자격 및 신청절차 등 자세한 사항은 공고문 참조&#xa;   ※ 시스템의 출고잔여대수는 실제 잔여대수와 다를 수 있으므로 담당자에게 확인 바랍니다&#xa; 2. 전기승용/화물/승합 보조금 신청기간(시스템상 ’추경1차‘)&#xa;   1) 전체기간 : '26. 6. 15. (월) 09:00 ~ '26. 11. 30. (월) 18:00&#xa;   2) 서류 접수 기간 : '26. 6. 15. (월) 09:00 ~ '26. 6. 17. (수) 18:00&#xa;   3) 자격 부여 기간 : '26. 6. 15. (월) 09:00 ~ '26. 6. 19. (금) 18:00&#xa;   4) 지원 가능 여부 확인 요청(승용) : '26. 6. 22. (월) 09:00 ~&#xa;   5) 지원 가능 여부 확인 요청(화물/승합) : '26. 6. 24. (수) 09:00 ~ &#xa;   ※ 신청 시 공고구분은 반드시 ’추경1‘로 선택하여야 함"
         },
@@ -4498,11 +4498,11 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 69572,
+          "registered_total": 69570,
           "registered_priority": 35,
-          "registered_corporate": 67080,
+          "registered_corporate": 67079,
           "registered_taxi": 1067,
-          "registered_general": 1390,
+          "registered_general": 1389,
           "delivered_total": 62019,
           "delivered_priority": 24,
           "delivered_corporate": 60085,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28902,
-          "selected_total": 63669,
+          "selected_total": 63671,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-23T01:41:16.506Z"
+      "timestamp": "2026-12-23T01:51:16.454Z"
     }
   ]
 }
