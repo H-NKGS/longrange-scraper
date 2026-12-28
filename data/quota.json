@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T07:01:15.976Z",
+  "timestamp": "2026-12-28T07:11:17.386Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -2258,11 +2258,11 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 234,
-          "registered_total": 398,
+          "registered_total": 397,
           "registered_priority": 85,
           "registered_corporate": 9,
           "registered_taxi": 18,
-          "registered_general": 286,
+          "registered_general": 285,
           "delivered_total": 254,
           "delivered_priority": 41,
           "delivered_corporate": 7,
@@ -2273,7 +2273,7 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 37,
-          "selected_total": 398,
+          "selected_total": 397,
           "selectedRemaining_total": 0,
           "note": "☆ 접 수 : 2026. 10. 12.(월) 10:00~18:00&#xa; ☆ 지원가능확인요청일 : 2026. 10. 14.(수) 16:00 ~&#xa; ☆사업물량은 15대(일반 14대, 공공기관 1대) &#xa; ☆대상자선정방식 : 출고,등록순(지원시스템 지원가능확인요청 순)"
         },
@@ -4503,10 +4503,10 @@
           "registered_corporate": 67032,
           "registered_taxi": 1064,
           "registered_general": 1379,
-          "delivered_total": 62333,
+          "delivered_total": 62334,
           "delivered_priority": 26,
           "delivered_corporate": 60385,
-          "delivered_taxi": 817,
+          "delivered_taxi": 818,
           "delivered_general": 1105,
           "remaining_total": 0,
           "remaining_priority": 0,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-28T07:01:15.824Z"
+      "timestamp": "2026-12-28T07:11:17.326Z"
     }
   ]
 }
