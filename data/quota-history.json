@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "lastUpdated": "2026. 12. 28. PM 12:01:15 KST",
+  "lastUpdated": "2026. 12. 28. PM 12:11:19 KST",
   "regions": {
     "1100": {
       "name": "서울특별시",
@@ -1523722,11 +1523722,11 @@
             "general": 466
           },
           "registered": {
-            "total": 1353,
+            "total": 1351,
             "priority": 399,
             "corporate": 52,
             "taxi": 74,
-            "general": 828
+            "general": 826
           },
           "delivered": {
             "total": 1343,
@@ -1523735,7 +1523735,7 @@
             "taxi": 73,
             "general": 822
           },
-          "selected": 1352,
+          "selected": 1350,
           "selectedRemaining": 0
         }
       },
@@ -1524640,11 +1524640,11 @@
             "general": 163
           },
           "registered": {
-            "total": 185,
+            "total": 184,
             "priority": 80,
             "corporate": 0,
             "taxi": 13,
-            "general": 92
+            "general": 91
           },
           "delivered": {
             "total": 171,
@@ -1524653,8 +1524653,8 @@
             "taxi": 13,
             "general": 79
           },
-          "selected": 185,
-          "selectedRemaining": 79
+          "selected": 184,
+          "selectedRemaining": 80
         }
       },
       "4221": {
@@ -1525626,8 +1525626,8 @@
             "general": 45
           },
           "registered": {
-            "total": 383,
-            "priority": 104,
+            "total": 382,
+            "priority": 103,
             "corporate": 13,
             "taxi": 2,
             "general": 264
@@ -1525639,7 +1525639,7 @@
             "taxi": 2,
             "general": 188
           },
-          "selected": 306,
+          "selected": 305,
           "selectedRemaining": 0
         }
       },
