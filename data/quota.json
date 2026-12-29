@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T05:21:29.030Z",
+  "timestamp": "2026-12-29T05:31:13.490Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -410,11 +410,11 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 165,
-          "registered_total": 2532,
+          "registered_total": 2531,
           "registered_priority": 876,
           "registered_corporate": 38,
           "registered_taxi": 62,
-          "registered_general": 1556,
+          "registered_general": 1555,
           "delivered_total": 2319,
           "delivered_priority": 820,
           "delivered_corporate": 35,
@@ -3938,8 +3938,8 @@
           "quota_corporate": 0,
           "quota_taxi": 13,
           "quota_general": 131,
-          "registered_total": 203,
-          "registered_priority": 41,
+          "registered_total": 201,
+          "registered_priority": 39,
           "registered_corporate": 4,
           "registered_taxi": 13,
           "registered_general": 145,
@@ -4498,14 +4498,14 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 69479,
+          "registered_total": 69476,
           "registered_priority": 35,
-          "registered_corporate": 67005,
+          "registered_corporate": 67002,
           "registered_taxi": 1062,
           "registered_general": 1377,
-          "delivered_total": 62444,
+          "delivered_total": 62446,
           "delivered_priority": 26,
-          "delivered_corporate": 60491,
+          "delivered_corporate": 60493,
           "delivered_taxi": 819,
           "delivered_general": 1108,
           "remaining_total": 0,
@@ -4513,14 +4513,14 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 28892,
-          "selected_total": 63723,
+          "selected_total": 63722,
           "selectedRemaining_total": 0,
           "note": "* 신청서 검토는 접수된 순으로 진행합니다.&#xa; * 차종별로 보조금이 상이하므로 실 잔여대수는 표기된 바와 다를 수 있습니다."
         }
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-29T05:21:28.998Z"
+      "timestamp": "2026-12-29T05:31:13.448Z"
     }
   ]
 }
