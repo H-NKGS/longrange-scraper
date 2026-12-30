@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "timestamp": "2026-12-30T06:51:27.788Z",
+  "timestamp": "2026-12-30T07:01:30.572Z",
   "total_regions": 161,
   "success_count": 161,
   "failed_count": 0,
@@ -1021,7 +1021,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "부산",
@@ -2039,7 +2039,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "대구",
@@ -3025,7 +3025,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "인천",
@@ -4019,7 +4019,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "광주",
@@ -5037,7 +5037,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z",
+      "timestamp": "2026-12-30T07:01:30.572Z",
       "convLocalExceptions": {
         "테슬라코리아___Model Y premium L AWD": 640000
       }
@@ -6034,7 +6034,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "울산",
@@ -7044,7 +7044,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "세종",
@@ -8838,7 +8838,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -10632,7 +10632,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -11626,7 +11626,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -13420,7 +13420,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -14406,7 +14406,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -16200,7 +16200,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -17194,7 +17194,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -18212,7 +18212,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -19222,7 +19222,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -20240,7 +20240,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -21258,7 +21258,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -22204,7 +22204,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -23206,7 +23206,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -24224,7 +24224,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -25242,7 +25242,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -26132,7 +26132,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -27078,7 +27078,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -28056,7 +28056,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -29850,7 +29850,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -30868,7 +30868,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -31886,7 +31886,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -32896,7 +32896,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -33882,7 +33882,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -35676,7 +35676,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z",
+      "timestamp": "2026-12-30T07:01:30.572Z",
       "convLocalExceptions": {
         "테슬라코리아___Model Y Premium Long Range AWD (2027)": 860000
       }
@@ -37473,7 +37473,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -38491,7 +38491,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -39493,7 +39493,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -40439,7 +40439,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z",
+      "timestamp": "2026-12-30T07:01:30.572Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive": 1100000,
         "BMW___iX1 eDrive20 (11HM)": 940000,
@@ -41430,7 +41430,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -42432,7 +42432,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경기",
@@ -43322,7 +43322,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z",
+      "timestamp": "2026-12-30T07:01:30.572Z",
       "convLocalExceptions": {
         "BMW___iX1 eDrive20 (11HM)": 780000,
         "BMW___iX2 eDrive20 (71GN)": 790000
@@ -44216,7 +44216,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -45162,7 +45162,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -46140,7 +46140,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -47030,7 +47030,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -48016,7 +48016,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -48906,7 +48906,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -49908,7 +49908,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -50926,7 +50926,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -51784,7 +51784,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z",
+      "timestamp": "2026-12-30T07:01:30.572Z",
       "convLocalExceptions": {
         "BMW___iX3 50 xDrive": 1370000
       }
@@ -52765,7 +52765,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -53711,7 +53711,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -54729,7 +54729,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -55619,7 +55619,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -56597,7 +56597,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -57591,7 +57591,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -58609,7 +58609,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -59611,7 +59611,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -60597,7 +60597,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "강원",
@@ -61599,7 +61599,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -62617,7 +62617,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -63603,7 +63603,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -64493,7 +64493,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -65495,7 +65495,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -66513,7 +66513,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -67531,7 +67531,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -68549,7 +68549,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -69535,7 +69535,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -70553,7 +70553,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -71499,7 +71499,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -72389,7 +72389,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -73335,7 +73335,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -74225,7 +74225,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -75227,7 +75227,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -76213,7 +76213,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -77159,7 +77159,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -78153,7 +78153,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -79155,7 +79155,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -80045,7 +80045,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -80935,7 +80935,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -81921,7 +81921,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -82939,7 +82939,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -83925,7 +83925,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -84815,7 +84815,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -85817,7 +85817,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -86803,7 +86803,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -87789,7 +87789,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -88679,7 +88679,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -89665,7 +89665,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -90683,7 +90683,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -91669,7 +91669,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -92559,7 +92559,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -93561,7 +93561,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -94419,7 +94419,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -95421,7 +95421,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -96367,7 +96367,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -97353,7 +97353,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전북",
@@ -98339,7 +98339,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -99325,7 +99325,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -100343,7 +100343,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -101289,7 +101289,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -102275,7 +102275,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -103269,7 +103269,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -104159,7 +104159,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -105953,7 +105953,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -106899,7 +106899,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -107789,7 +107789,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -108783,7 +108783,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z",
+      "timestamp": "2026-12-30T07:01:30.572Z",
       "convLocalExceptions": {
         "기아___PV5 패신저 5인승(1-2-2) 롱레인지": 6870000,
         "기아___PV5 패신저 7인승(2-2-3) 롱레인지": 6820000,
@@ -109737,7 +109737,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -110627,7 +110627,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -111629,7 +111629,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -112623,7 +112623,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -113641,7 +113641,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -114627,7 +114627,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -115517,7 +115517,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -116407,7 +116407,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -117393,7 +117393,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -118339,7 +118339,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -119341,7 +119341,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "전남",
@@ -120327,7 +120327,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -121217,7 +121217,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -122107,7 +122107,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -123093,7 +123093,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -124111,7 +124111,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -125097,7 +125097,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -126115,7 +126115,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -127133,7 +127133,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -128127,7 +128127,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -129145,7 +129145,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -130147,7 +130147,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -131037,7 +131037,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -132031,7 +132031,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -133049,7 +133049,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -134043,7 +134043,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -134989,7 +134989,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -135879,7 +135879,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -136769,7 +136769,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -137787,7 +137787,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -138677,7 +138677,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -139679,7 +139679,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -140697,7 +140697,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경북",
@@ -141715,7 +141715,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -143509,7 +143509,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -144511,7 +144511,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -145529,7 +145529,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -146547,7 +146547,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -147525,7 +147525,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -148511,7 +148511,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -149739,160 +149739,160 @@
           "manufacturer": "BMW",
           "model": "MINI Aceman SE(PNC)",
           "national": 4100000,
-          "local": 0,
-          "total": 4100000
+          "local": 1440000,
+          "total": 5540000
         },
         "BMW___MINI Aceman E(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "MINI Aceman E(PNC)",
           "national": 4100000,
-          "local": 0,
-          "total": 4100000
+          "local": 1440000,
+          "total": 5540000
         },
         "BMW___MINI Countryman E(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "MINI Countryman E(PNC)",
           "national": 2220000,
-          "local": 0,
-          "total": 2220000
+          "local": 780000,
+          "total": 3000000
         },
         "BMW___MINI Countryman SE ALL4(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "MINI Countryman SE ALL4(PNC)",
           "national": 2080000,
-          "local": 0,
-          "total": 2080000
+          "local": 730000,
+          "total": 2810000
         },
         "BMW___i4 eDrive 40 LCI(21HD)(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "i4 eDrive 40 LCI(21HD)(PNC)",
           "national": 2490000,
-          "local": 0,
-          "total": 2490000
+          "local": 880000,
+          "total": 3370000
         },
         "BMW___i4 eDrive 40 LCI(61HD)(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "i4 eDrive 40 LCI(61HD)(PNC)",
           "national": 2610000,
-          "local": 0,
-          "total": 2610000
+          "local": 920000,
+          "total": 3530000
         },
         "BMW___i4 M60 LCI (71HD)(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "i4 M60 LCI (71HD)(PNC)",
           "national": 2380000,
-          "local": 0,
-          "total": 2380000
+          "local": 840000,
+          "total": 3220000
         },
         "BMW___i5 eDrive 40(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "i5 eDrive 40(PNC)",
           "national": 2670000,
-          "local": 0,
-          "total": 2670000
+          "local": 940000,
+          "total": 3610000
         },
         "BMW___iX1 eDrive20 (11HM)(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "iX1 eDrive20 (11HM)(PNC)",
           "national": 2400000,
-          "local": 0,
-          "total": 2400000
+          "local": 840000,
+          "total": 3240000
         },
         "BMW___iX1 eDrive20(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "iX1 eDrive20(PNC)",
           "national": 2170000,
-          "local": 0,
-          "total": 2170000
+          "local": 770000,
+          "total": 2940000
         },
         "BMW___iX1 xDrive30(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "iX1 xDrive30(PNC)",
           "national": 1970000,
-          "local": 0,
-          "total": 1970000
+          "local": 700000,
+          "total": 2670000
         },
         "BMW___iX2 eDrive20 (71GN)(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "iX2 eDrive20 (71GN)(PNC)",
           "national": 2440000,
-          "local": 0,
-          "total": 2440000
+          "local": 860000,
+          "total": 3300000
         },
         "BMW___iX2 eDrive20(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "iX2 eDrive20(PNC)",
           "national": 2190000,
-          "local": 0,
-          "total": 2190000
+          "local": 770000,
+          "total": 2960000
         },
         "BMW___iX3 50 xDrive(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "iX3 50 xDrive(PNC)",
           "national": 2900000,
-          "local": 0,
-          "total": 2900000
+          "local": 1020000,
+          "total": 3920000
         },
         "BMW___IX3 50 xDrive SE(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "IX3 50 xDrive SE(PNC)",
           "national": 2900000,
-          "local": 0,
-          "total": 2900000
+          "local": 1020000,
+          "total": 3920000
         },
         "BMW___MINI JCW Aceman E(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "MINI JCW Aceman E(PNC)",
           "national": 2020000,
-          "local": 0,
-          "total": 2020000
+          "local": 710000,
+          "total": 2730000
         },
         "BMW___MINI JCW E(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "MINI JCW E(PNC)",
           "national": 1960000,
-          "local": 0,
-          "total": 1960000
+          "local": 690000,
+          "total": 2650000
         },
         "BMW___MINI Cooper SE(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "MINI Cooper SE(PNC)",
           "national": 4060000,
-          "local": 0,
-          "total": 4060000
+          "local": 1430000,
+          "total": 5490000
         },
         "BMW___New MINI Countryman E(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "New MINI Countryman E(PNC)",
           "national": 2430000,
-          "local": 0,
-          "total": 2430000
+          "local": 860000,
+          "total": 3290000
         },
         "BMW___New MINI Countryman SE ALL4(PNC)": {
           "type": "일반승용",
           "manufacturer": "BMW",
           "model": "New MINI Countryman SE ALL4(PNC)",
           "national": 2300000,
-          "local": 0,
-          "total": 2300000
+          "local": 760000,
+          "total": 3060000
         },
         "테슬라코리아___Model 3 Performance": {
           "type": "일반승용",
@@ -150139,16 +150139,16 @@
           "manufacturer": "케이지모빌리티",
           "model": "토레스 EVX 18인치(2026)(PNC)",
           "national": 3710000,
-          "local": 0,
-          "total": 3710000
+          "local": 1300000,
+          "total": 5010000
         },
         "케이지모빌리티___토레스 EVX 20인치(2026)(PNC)": {
           "type": "일반승용",
           "manufacturer": "케이지모빌리티",
           "model": "토레스 EVX 20인치(2026)(PNC)",
           "national": 3640000,
-          "local": 0,
-          "total": 3640000
+          "local": 1270000,
+          "total": 4910000
         },
         "폴스타오토모티브코리아___Polestar 4 Coupe Rear Motor": {
           "type": "일반승용",
@@ -150275,37 +150275,37 @@
           "manufacturer": "현대자동차",
           "model": "캐스퍼 일렉트릭 크로스 17인치(PNC)",
           "national": 4970000,
-          "local": 0,
-          "total": 4970000
+          "local": 1750000,
+          "total": 6720000
         },
         "현대자동차___캐스퍼 일렉트릭 항속형 15인치(PNC)": {
           "type": "경·소형",
           "manufacturer": "현대자동차",
           "model": "캐스퍼 일렉트릭 항속형 15인치(PNC)",
           "national": 5000000,
-          "local": 0,
-          "total": 5000000
+          "local": 1750000,
+          "total": 6750000
         },
         "현대자동차___캐스퍼 일렉트릭 항속형 17인치(PNC)": {
           "type": "경·소형",
           "manufacturer": "현대자동차",
           "model": "캐스퍼 일렉트릭 항속형 17인치(PNC)",
           "national": 5000000,
-          "local": 0,
-          "total": 5000000
+          "local": 1750000,
+          "total": 6750000
         },
         "현대자동차___캐스퍼 일렉트릭 기본형 15인치(PNC)": {
           "type": "경·소형",
           "manufacturer": "현대자동차",
           "model": "캐스퍼 일렉트릭 기본형 15인치(PNC)",
           "national": 5000000,
-          "local": 0,
-          "total": 5000000
+          "local": 1750000,
+          "total": 6750000
         }
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -151323,7 +151323,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -152317,7 +152317,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -153303,7 +153303,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -154193,7 +154193,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -155211,7 +155211,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -156213,7 +156213,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -157231,7 +157231,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -158177,7 +158177,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -159163,7 +159163,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -160053,7 +160053,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "경남",
@@ -161071,7 +161071,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "제주",
@@ -162081,7 +162081,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "공단",
@@ -163059,7 +163059,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충북",
@@ -164077,7 +164077,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     },
     {
       "parentName": "충남",
@@ -165095,7 +165095,7 @@
       },
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-30T06:51:27.788Z"
+      "timestamp": "2026-12-30T07:01:30.572Z"
     }
   ]
 }
