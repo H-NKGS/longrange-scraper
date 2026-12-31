@@ -94,6 +94,9 @@ async function peek(code, gubun, year, tries = 2, timeoutMs = PEEK_TIMEOUT_MS) {
   return { ok: false, why };
 }
 
+/** 첨부 주소에 적힌 연도. 없으면 null. */
+const yearOf = (f) => Number(/[?&]year=(\d{4})/.exec(f?.url || '')?.[1]) || null;
+
 /** 동시 실행. ★4가 최적 — 8·12는 오히려 느려지고 실패가 는다(실측). */
 async function mapLimit(items, limit, fn) {
   const q = [...items];
@@ -132,10 +135,12 @@ async function buildNoticeLinks(regions, opt = {}) {
   let unknown = 0;      // 확인 실패(네트워크 예외) — 이전 값을 그대로 지킨 건수
   let cut = 0;          // 시간 상한에 걸려 두드리지 않은 칸 — 0이어야 정상
   let vanishing = 0;    // "사라진 것 같다" 로 관찰됐지만 아직 지우지 않은 건수
+  let carried = 0;      // 새해 파일이 아직 없어 지난해 파일을 유지한 건수
+  let rolled = 0;       // 새해 파일이 올라와 목록에서 내린 지난해 파일 건수 — 사고성 감소가 아니다
   const removed = [];   // 실제로 지운 것 — 로그에 이름을 남긴다
   for (const r of regions) {
     const code = String(r.code);
-    const arr = [];
+    let arr = [];
     // ★알려진 칸만 두드린다.
     //   전수로 훑으면 161×11=1,771 인데 실제 첨부는 388개다. 빈 칸 1,383개를
     //   매번 두드리는 게 전체 시간의 78% 였다. 어디에 있는지 이미 아는데도.
@@ -171,8 +176,22 @@ async function buildNoticeLinks(regions, opt = {}) {
            전수 훑기가 돌기 전까지 스스로는 절대 못 돌아온다(한 방향 톱니바퀴).
            → ① 그 자리에서 한 번 더 확인하고 ② 그래도 없으면 MISS_LIMIT 번 연속으로
              관찰될 때까지 이전 값을 유지한다. 진짜 내려간 공고는 며칠 안에 사라진다. */
-        const again = await peek(code, g, year, 2, timeoutMs);
+        /* ★새해에는 칸 주소의 연도가 바뀐다. 지난해 파일을 새해 주소로만 물으면 공고 전이라 전부
+           '없음' 이고, 3회 뒤 목록이 통째로 지워진다(2027-01-01 02:13 KST 런: 471건 전부 삭제 판정).
+           → 지난해 파일이 남아 있는지는 **지난해 주소로** 확인한다. */
+        const oldYear = yearOf(old);
+        const lastYear = oldYear !== null && oldYear < year;
+        const again = await peek(code, g, lastYear ? oldYear : year, 2, timeoutMs);
         asked++;
+        if (lastYear && !again.ok) {
+          arr.push({ ...old, stale: true }); files++; unknown++;
+          continue;
+        }
+        if (lastYear && again.name) {
+          const { miss: _miss, stale: _stale, ...keep } = old;   // 살아 있음이 확인됐다
+          arr.push(keep); files++; carried++;
+          continue;
+        }
         if (again.ok && again.name) {
           name = again.name;          // 첫 응답이 헛것이었다 — 살아 있다
         } else {
@@ -193,6 +212,13 @@ async function buildNoticeLinks(regions, opt = {}) {
       files++;
       if (!GUBUN.includes(g)) surprises.push(`${code}/${g}: ${name}`);
     }
+    /* ★새해 파일이 하나라도 올라온 지역은 지난해 파일을 내린다 — 두 해 공고가 섞이면 옛 조건을 읽게 된다. */
+    if (arr.some((f) => yearOf(f) === year)) {
+      const cur = arr.filter((f) => yearOf(f) === null || yearOf(f) >= year);
+      rolled += arr.length - cur.length;
+      files -= arr.length - cur.length;
+      arr = cur;
+    }
     if (arr.length) out[code] = { sido: r.parentName || '', region: r.localName || '', files: arr };
   }
 
@@ -211,6 +237,8 @@ async function buildNoticeLinks(regions, opt = {}) {
     cutCount: cut,          // 시간 상한으로 두드리지 않은 칸 (0이어야 정상)
     vanishingCount: vanishing,  // '없다' 로 왔지만 아직 안 지운 건수 — 삭제 사고의 조기경보
     removedCount: removed.length,
+    carriedCount: carried,  // 새해 공고 전이라 지난해 파일을 유지한 건수
+    rolledCount: rolled,    // 새해 파일로 바뀌며 내린 지난해 파일 건수
     scanMode: opt.known ? 'known' : 'full',
     byExt,
     surprises: surprises.slice(0, 20),
@@ -220,6 +248,8 @@ async function buildNoticeLinks(regions, opt = {}) {
   if (unknown) log(`   ⚠️ 확인 실패 ${unknown}건 — 이전 값을 유지했다(지우지 않음)`);
   if (cut) log(`   ⏱ 시간 상한 ${Math.round(budgetMs / 60000)}분에 걸려 ${cut}칸은 두드리지 않았다(이전 값 유지)`);
   if (vanishing) log(`   ⏳ 사라짐 의심 ${vanishing}건 — ${MISS_LIMIT}회 연속까지는 유지한다`);
+  if (carried) log(`   📅 ${year}년 파일이 아직 없어 지난해 파일 ${carried}건 유지`);
+  if (rolled) log(`   📅 ${year}년 파일이 올라온 지역의 지난해 파일 ${rolled}건을 내렸다`);
   if (removed.length) log(`   🗑 삭제 ${removed.length}건: ${removed.slice(0, 10).join(' / ')}${removed.length > 10 ? ' …' : ''}`);
   if (surprises.length) log(`   ⚠️ 새 구분: ${surprises.join(' / ')} → notice-files.js GUBUN 확장 필요`);
   return result;

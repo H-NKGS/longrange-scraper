@@ -114,7 +114,8 @@ async function main() {
      그 파일들은 지금도 환경부 서버에서 정상으로 내려받힌다 — 전부 거짓 삭제였다.
      정상 감소는 한 번에 몇 건이다. 두 자릿수가 한 번에 빠지면 그건 사고다.
      진짜로 대량 정리를 해야 하면 NOTICE_ALLOW_DROP=1 로 명시적으로 넘긴다. */
-  const dropped = prev ? prev.fileCount - data.fileCount : 0;
+  // ★새해 파일로 바뀌며 내려간 지난해 파일은 사고가 아니다 — 빼지 않으면 새해 공고가 몰릴 때 계속 막힌다.
+  const dropped = prev ? prev.fileCount - data.fileCount - data.rolledCount : 0;
   const dropPct = prev && prev.fileCount ? dropped / prev.fileCount : 0;
   if (dropped >= 10 && dropPct > 0.05 && process.env.NOTICE_ALLOW_DROP !== '1') {
     console.error(`❌ 한 번에 ${dropped}건(${(dropPct * 100).toFixed(1)}%) 감소 — 사고로 보고 쓰지 않는다`);

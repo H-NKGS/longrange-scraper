@@ -97,6 +97,42 @@ async function t(name, fn) {
       || JSON.stringify(seen.slice(0, 2));
   });
 
+  console.log('\n■ 해가 바뀔 때 (2027-01-01 실제 사고: 471건 전부 삭제 판정)');
+  /* 지난해 주소를 가진 목록. 이미 2회 '없음' 이 쌓인 상태 = 사고 직전의 실제 데이터 */
+  const lastYearKnown = Object.fromEntries(regions.map((r) => [r.code, { ...known[r.code],
+    files: known[r.code].files.map((f) => ({ ...f, miss: 2,
+      url: `https://ev.or.kr/x?year=2026&local_cd=${r.code}&attach_gubun=${f.gubun}` })) }]));
+  /* alive(연도, 지역, 칸) 이 true 인 칸만 파일이 있는 서버 */
+  const server = (alive) => async (u) => {
+    const q = new URL(u).searchParams;
+    return alive(q.get('year'), q.get('local_cd'), q.get('attach_gubun')) ? FAKE.ok() : FAKE.empty500();
+  };
+  const roll = (fake) => run(fake, { known: lastYearKnown, year: 2027 });
+
+  await t('★★새해 공고 전 — 지난해 주소로 살아 있으면 6건 유지하고 \'없음\' 횟수를 지운다', async () => {
+    const { r } = await roll(server((y) => y === '2026'));
+    const fs2 = Object.values(r.regions).flatMap((v) => v.files);
+    return (r.fileCount === 6 && r.carriedCount === 6 && r.vanishingCount === 0 && r.removedCount === 0
+      && fs2.every((f) => f.miss === undefined && f.url.includes('year=2026')))
+      || JSON.stringify({ ...r, regions: undefined });
+  });
+  await t('★새해 파일이 올라온 지역만 새해 것으로 바꾸고, 내린 건수를 따로 센다', async () => {
+    const { r } = await roll(server((y, c, g) => y === '2026' || (c === '1100' && g === 'A')));
+    const seoul = r.regions['1100'].files;
+    return (seoul.length === 1 && seoul[0].url.includes('year=2027') && r.rolledCount === 1
+      && r.fileCount === 5 && r.regions['2600'].files.length === 2)
+      || JSON.stringify({ ...r, regions: r.regions['1100'] });
+  });
+  await t('지난해 주소에서도 없으면 기존대로 3회째에 지운다', async () => {
+    const { r } = await roll(server(() => false));
+    return (r.fileCount === 0 && r.removedCount === 6) || `file=${r.fileCount} removed=${r.removedCount}`;
+  });
+  await t('지난해 주소 확인이 끊기면 지우지 않고 확인 실패로 센다', async () => {
+    const { r } = await roll(async (u) => (u.includes('year=2026') ? FAKE.fail() : FAKE.empty500()));
+    return (r.fileCount === 6 && r.unknownCount === 6 && r.removedCount === 0)
+      || `file=${r.fileCount} unknown=${r.unknownCount}`;
+  });
+
   console.log('\n■ 믿을 수 있는 결과인가 (lastFullAt 을 찍을지)');
   const T = (fileCount, unknownCount, cutCount) => trustworthy({ fileCount, unknownCount, cutCount });
   await t('평소 수준(14/469) 은 믿는다', async () => T(469, 14, 0) === true || 'false');
