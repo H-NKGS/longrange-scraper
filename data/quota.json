@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T05:21:19.919Z",
+  "timestamp": "2026-12-31T05:31:38.547Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -3882,11 +3882,11 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 50,
-          "registered_total": 150,
-          "registered_priority": 45,
+          "registered_total": 142,
+          "registered_priority": 43,
           "registered_corporate": 0,
           "registered_taxi": 1,
-          "registered_general": 104,
+          "registered_general": 98,
           "delivered_total": 142,
           "delivered_priority": 43,
           "delivered_corporate": 0,
@@ -3897,7 +3897,7 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 0,
-          "selected_total": 150,
+          "selected_total": 142,
           "selectedRemaining_total": 0,
           "note": "● 왼쪽의 잔여대수와 실잔여대수는 다릅니다.&#xa; ● 봉화군 상반기 2차(6/8) 승용 마감했습니다.&#xa; ● 봉화군 하반기(7/22) 승용 접수시작./ 화물 현재 접수중.&#xa; ● 지원가능확인요청순으로 예산범위 내에서 대상자 확정."
         },
@@ -4503,9 +4503,9 @@
           "registered_corporate": 66946,
           "registered_taxi": 1060,
           "registered_general": 1371,
-          "delivered_total": 62655,
+          "delivered_total": 62656,
           "delivered_priority": 26,
-          "delivered_corporate": 60680,
+          "delivered_corporate": 60681,
           "delivered_taxi": 830,
           "delivered_general": 1119,
           "remaining_total": 0,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-31T05:21:19.863Z"
+      "timestamp": "2026-12-31T05:31:38.516Z"
     }
   ]
 }
