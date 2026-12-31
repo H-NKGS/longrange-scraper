@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T05:51:21.009Z",
+  "timestamp": "2026-12-31T06:01:20.339Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -1950,11 +1950,11 @@
           "quota_corporate": 0,
           "quota_taxi": 3,
           "quota_general": 185,
-          "registered_total": 454,
-          "registered_priority": 106,
+          "registered_total": 449,
+          "registered_priority": 104,
           "registered_corporate": 12,
-          "registered_taxi": 23,
-          "registered_general": 313,
+          "registered_taxi": 21,
+          "registered_general": 312,
           "delivered_total": 352,
           "delivered_priority": 87,
           "delivered_corporate": 11,
@@ -1965,7 +1965,7 @@
           "remaining_corporate": 0,
           "remaining_taxi": 0,
           "remaining_general": 0,
-          "selected_total": 449,
+          "selected_total": 444,
           "selectedRemaining_total": 0,
           "note": "사업명 : 2026년도 공주시 상반기 전기자동차 보급사업 공고&#xa; 승용, 화물 2026. 9. 11. 공고예정입니다.&#xa; 접수는 승용 9. 17. 화물 9. 21. 예정입니다.&#xa; (승용 130대, 화물 70대 지원 예정)&#xa; 상반기와는 달리 하반기는 동시 다발 접속으로 인한 오류 방지를 위해 오전 10시부터 접수 및 지원가능요청 시작이오니 착오없으시길 바랍니다."
         },
@@ -3518,11 +3518,11 @@
           "quota_corporate": 0,
           "quota_taxi": 14,
           "quota_general": 604,
-          "registered_total": 433,
+          "registered_total": 432,
           "registered_priority": 131,
           "registered_corporate": 10,
           "registered_taxi": 9,
-          "registered_general": 283,
+          "registered_general": 282,
           "delivered_total": 429,
           "delivered_priority": 131,
           "delivered_corporate": 10,
@@ -3533,8 +3533,8 @@
           "remaining_corporate": 0,
           "remaining_taxi": 5,
           "remaining_general": 325,
-          "selected_total": 432,
-          "selectedRemaining_total": 296,
+          "selected_total": 431,
+          "selectedRemaining_total": 297,
           "note": "★ 승용 마감(예산 내에서 대상자 선정 마무리 되었습니다. 출고기한 내 미출고로 인한 대상자 취소 또는 대상자의 포기 등 잔여예산 발생시 대기 순번대로 대상자 선정해드립니다.)&#xa; &#xa; ←통합누리집의 잔여대수와 실제 잔여대수 차이 있음.&#xa; ★ 추경2차 접수번호 307번부터 부여&#xa; ★ 차종별 단가 및 추가지원금 적용 여부에 따라 실제 지원 대수는 공고대수보다 적을수 있음&#xa; &#xa; 대상자 선정이 되어야 보조금 확정 받으시는 겁니다 ! &#xa; 신청접수 후 순차적으로 자격부여 해 드립니다.(우선순위 선 자격부여 예정)&#xa; 자격부여 받으신 후 제작사 쪽에서 10일이내 출고 가능할 시 지원가능확인요청 신청순으로 대상자 선정해드립니다.&#xa; &#xa; 구매자 특성 확인필수, 추가보조금은 신청 단계에서만 반영가능 추후 소급적용 불가 !!!!!&#xa; &#xa; 전화문의로 인하여 업무가 지연이 되오니 신청단계 관련 독촉전화 자제 부탁드리며&#xa; 추가보조금 및 관련 제출 서류 내용은 공고문 확인 바랍니다."
         },
         {
@@ -4503,10 +4503,10 @@
           "registered_corporate": 66946,
           "registered_taxi": 1060,
           "registered_general": 1370,
-          "delivered_total": 62656,
+          "delivered_total": 62659,
           "delivered_priority": 26,
-          "delivered_corporate": 60681,
-          "delivered_taxi": 830,
+          "delivered_corporate": 60683,
+          "delivered_taxi": 831,
           "delivered_general": 1119,
           "remaining_total": 0,
           "remaining_priority": 0,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-31T05:51:20.952Z"
+      "timestamp": "2026-12-31T06:01:20.283Z"
     }
   ]
 }
