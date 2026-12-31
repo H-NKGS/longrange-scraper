@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T04:21:17.250Z",
+  "timestamp": "2026-12-31T04:31:13.875Z",
   "total_regions": 1,
   "success_count": 1,
   "failed_count": 0,
@@ -4498,14 +4498,14 @@
           "quota_corporate": 0,
           "quota_taxi": 0,
           "quota_general": 30000,
-          "registered_total": 69429,
+          "registered_total": 69421,
           "registered_priority": 35,
-          "registered_corporate": 66961,
+          "registered_corporate": 66953,
           "registered_taxi": 1061,
           "registered_general": 1372,
-          "delivered_total": 62651,
+          "delivered_total": 62652,
           "delivered_priority": 26,
-          "delivered_corporate": 60677,
+          "delivered_corporate": 60678,
           "delivered_taxi": 830,
           "delivered_general": 1118,
           "remaining_total": 0,
@@ -4520,7 +4520,7 @@
       ],
       "success": true,
       "attempts": 1,
-      "timestamp": "2026-12-31T04:21:17.201Z"
+      "timestamp": "2026-12-31T04:31:13.829Z"
     }
   ]
 }
