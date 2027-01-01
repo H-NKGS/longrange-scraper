@@ -94,6 +94,8 @@ jobs:
           path: |
             data/quota.json
             data/quota-history*.json
+            data/collection-status.json
+            held-quota.json
 
       # ========================================
       # 4. 데이터 검증
@@ -169,13 +171,19 @@ jobs:
           #   그 결과 data/ 가 7.22 에 얼어붙었고, 변경감지의 전제("git HEAD = 직전 커밋본")가 깨져
           #   매 런 139개 지역이 거짓 변경으로 잡혀 vw-k 재검증을 폭주시켰다.
           #   → 경로별로 따로 add 한다. 하나가 없어도 나머지는 스테이징된다.
-          for p in data/quota.json data/quota-detail.json data/quota-detail-history*.json data/notice-schedule.json data/notice-links.json data/aux-baseline.json data/change-history.json data/change-history-self.json data/quota-history*.json data/quota-history data/note-history data/detail-history data/webhook-status.json data/*/subsidies.json data/*/vehicles.json data/*/subsidies-legacy.json data/years.json; do
+          for p in data/collection-status.json data/quota.json data/quota-detail.json data/quota-detail-history*.json data/notice-schedule.json data/notice-links.json data/aux-baseline.json data/change-history.json data/change-history-self.json data/quota-history*.json data/quota-history data/note-history data/detail-history data/webhook-status.json data/*/subsidies.json data/*/vehicles.json data/*/subsidies-legacy.json data/years.json; do
             git add "$p" 2>/dev/null || true
           done
 
           if ! git diff --quiet --staged; then
             echo "Data changes detected. Committing and pushing..."
-            git commit -m "Update EV quota data: $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M:%S KST')"
+            # 새해 공고 대기·보류 중이면 자료는 그대로고 확인 시각만 바뀐다 — 자료 갱신처럼 적지 않는다.
+            if [ "$(git diff --staged --name-only)" == "data/collection-status.json" ]; then
+              LABEL="Year gate status (data unchanged)"
+            else
+              LABEL="Update EV quota data"
+            fi
+            git commit -m "$LABEL: $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M:%S KST')"
 
             # ★5→3: 최악 5.7분은 10분 주기에 너무 길다. 어차피 10분 뒤 다시 만든다.
             MAX_RETRIES=3
@@ -508,10 +516,13 @@ jobs:
           if [ "${{ steps.validate.outputs.valid }}" == "true" ]; then
             echo "✅ 이번 런 수집 정상"; exit 0
           fi
+          # 새해 공고 대기 중엔 자료 시각이 안 바뀐다 — '마지막으로 정상 확인한 시각'(checkedAt)이 더 새것이면 그걸로 잰다.
+          CHECKED=$(git show HEAD:data/collection-status.json 2>/dev/null | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).checkedAt||'')}catch(e){console.log('')}})")
           TS=$(git show HEAD:data/quota.json | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).timestamp||'')}catch(e){console.log('')}})")
           if [ -z "$TS" ]; then
             echo "::error title=정상본 시각 없음::HEAD 의 data/quota.json 에서 timestamp 를 읽지 못했다"; exit 1
           fi
+          if [[ "$CHECKED" > "$TS" ]]; then TS="$CHECKED"; fi   # 둘 다 UTC ISO 라 글자 순서 = 시간 순서
           AGE_MIN=$(node -e "console.log(Math.floor((Date.now()-Date.parse(process.argv[1]))/60000))" "$TS")
           LIMIT=30
           if [ "$AGE_MIN" -gt "$LIMIT" ]; then
