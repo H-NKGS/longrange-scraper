@@ -11,6 +11,7 @@ const { computeChangedCodes, auxChangedCodes, buildKeyToCode,
 const { parseChangeHistory, summarize } = require('./parse-change-history');
 const { parseSubsidyXlsx } = require('./parse-subsidy-xlsx');
 const { downloadExcel } = require('./ev-excel-download');
+const { applyYearGate, excelYears } = require('./year-gate');
 
 const TEST_MODE = false;
 const MAX_RETRIES = 3;
@@ -93,8 +94,10 @@ async function scrapeRegionWithRetry(browser, region) {
       let schedule = null;
       let changes = null;
       let subsidy = null;
+      let years = [];
       try {
         const sheets = readSheets(buf);
+        years = excelYears(sheets);
         detail = parseQuotaDetail(sheets);
         // ★공고별_일정 = 추경 개시 신호. 같은 Excel 이라 추가 요청 0.
         schedule = parseNoticeSchedule(sheets);
@@ -112,7 +115,10 @@ async function scrapeRegionWithRetry(browser, region) {
       }
       await page.close();
 
-      if (!quotaData.length) throw new Error('Excel 을 받았으나 행이 0건입니다');
+      if (!quotaData.length) {
+        // 여기까지 왔으면 시트·열은 정상이다(없으면 parseQuotaXlsx 가 먼저 던진다) — 연도 문지기가 이 표시를 본다.
+        throw Object.assign(new Error('Excel 을 받았으나 행이 0건입니다'), { emptyExcel: true });
+      }
 
       if (attempt > 1) {
         console.log(`   ✅ 재시도 ${attempt}회 성공`);
@@ -123,6 +129,7 @@ async function scrapeRegionWithRetry(browser, region) {
         localName: region.localName,
         code: region.code,
         quotaData: quotaData,
+        years,
         detail,
         schedule,
         // ★여기 빠져 있어서 380행의 results.find(r => r.changes) 가 늘 undefined 였다.
@@ -154,6 +161,7 @@ async function scrapeRegionWithRetry(browser, region) {
           quotaData: [],
           success: false,
           error: error.message,
+          emptyExcel: !!error.emptyExcel,
           attempts: attempt,
           timestamp: new Date().toISOString()
         };
@@ -406,6 +414,11 @@ async function main() {
     console.log('');
 
     await fs.mkdir('data', { recursive: true });
+
+    // ★새해 빈 엑셀·일부 지역만 온 새해 자료는 여기서 끝낸다 — 아래 저장(quota·이력·모델 보조금)에 닿지 않게.
+    const gate = await applyYearGate(result);
+    delete result.years; delete result.emptyExcel;   // quota.json 모양을 그대로 둔다
+    if (gate === 'waiting' || gate === 'held') return;
 
     // ★부가 필드(quota-detail)는 quota.json 안에 넣지 않는다.
     //   quota.json 은 **방문자 브라우저가 직접 받는다**(vw-k RegionSubsidyStatus, 285KB).
