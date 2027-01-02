@@ -11,7 +11,9 @@ const { computeChangedCodes, auxChangedCodes, buildKeyToCode,
 const { parseChangeHistory, summarize } = require('./parse-change-history');
 const { parseSubsidyXlsx } = require('./parse-subsidy-xlsx');
 const { downloadExcel } = require('./ev-excel-download');
-const { applyYearGate, excelYears } = require('./year-gate');
+const { applyYearGate, excelYears, kstYear } = require('./year-gate');
+const { carSnapshot, writeSlice, sameText } = require('./quota-snapshot');
+const { saveByYear } = require('./by-year');
 
 const TEST_MODE = false;
 const MAX_RETRIES = 3;
@@ -95,8 +97,9 @@ async function scrapeRegionWithRetry(browser, region) {
       let changes = null;
       let subsidy = null;
       let years = [];
+      let sheets = null;
       try {
-        const sheets = readSheets(buf);
+        sheets = readSheets(buf);
         years = excelYears(sheets);
         detail = parseQuotaDetail(sheets);
         // ★공고별_일정 = 추경 개시 신호. 같은 Excel 이라 추가 요청 0.
@@ -130,6 +133,7 @@ async function scrapeRegionWithRetry(browser, region) {
         code: region.code,
         quotaData: quotaData,
         years,
+        sheets,
         detail,
         schedule,
         // ★여기 빠져 있어서 380행의 results.find(r => r.changes) 가 늘 undefined 였다.
@@ -173,7 +177,7 @@ async function scrapeRegionWithRetry(browser, region) {
 // ==========================================
 // 일일 스냅샷 히스토리 누적
 // ==========================================
-async function saveQuotaHistory(quotaData, regions) {
+async function saveQuotaHistory(quotaData, regions, currentYear) {
   const HISTORY_PATH = 'data/quota-history.json';
 
   // 지역명 → 코드 매핑 (프론트엔드에서 코드로 조회 가능)
@@ -193,7 +197,6 @@ async function saveQuotaHistory(quotaData, regions) {
   // 오늘 날짜 (KST)
   const now = new Date();
   const today = now.toLocaleDateString('en-CA', { timeZone: 'Asia/Seoul' });
-  const currentYear = parseInt(today.substring(0, 4));
 
   // 기존 히스토리 읽기
   let history;
@@ -228,24 +231,7 @@ async function saveQuotaHistory(quotaData, regions) {
     }
 
     const vehicleType = row.vehicleType || '기타';
-    todaySnapshot[code][vehicleType] = {
-      total: { total: row.quota_total, priority: row.quota_priority, corporate: row.quota_corporate, taxi: row.quota_taxi, general: row.quota_general },
-      remaining: { total: row.remaining_total, priority: row.remaining_priority, corporate: row.remaining_corporate, taxi: row.remaining_taxi, general: row.remaining_general },
-      registered: { total: row.registered_total, priority: row.registered_priority, corporate: row.registered_corporate, taxi: row.registered_taxi, general: row.registered_general },
-      delivered: { total: row.delivered_total, priority: row.delivered_priority, corporate: row.delivered_corporate, taxi: row.delivered_taxi, general: row.delivered_general },
-      /* ★선정 대수·선정 잔여 — 2026-08-23 추가.
-         화면 **헤드라인**("선정 기준 남은 자리")이 이 값인데 스냅샷에 없었다.
-         그래서 신선도 문구가 이 숫자의 변동을 못 봤다 —
-         실측: 강릉 4215 가 오늘 486 → 407 로 **58번** 바뀌었는데 화면은 "2일째 변동 없음".
-         ★여기 넣으면 사이트 코드를 한 줄도 안 고쳐도 된다. trend.ts 의 sig 가
-           `JSON.stringify(car)` 로 기록 전체를 비교하므로 자동으로 판정에 들어온다.
-         ★재생성 비용은 안 늘어난다 — regionSignatures 가 이미
-           selected_total·selectedRemaining_total 을 보고 있어서, 이 값이 바뀐 지역은
-           지금도 changed-codes 에 들어가 재검증된다. 화면 문구가 그 사실을 못 읽었을 뿐이다.
-         ⚠️ 과거 스냅샷에는 이 필드가 없다 — 오늘부터 쌓인다. */
-      selected: row.selected_total ?? null,
-      selectedRemaining: row.selectedRemaining_total ?? null
-    };
+    todaySnapshot[code][vehicleType] = carSnapshot(row);
   }
 
   // 오늘 날짜 엔트리 덮어쓰기 (같은 날 여러번 실행 시 최신값 유지)
@@ -262,30 +248,6 @@ async function saveQuotaHistory(quotaData, regions) {
   // [지역별 슬라이스] data/quota-history/<code>.json — 전체 파일(~17MB)과 동일 스키마의
   // 1지역 슬라이스(minified ~50KB). vw-k 클라이언트가 지역 하나의 추이만 받도록(방문자 대역폭).
   // 실데이터(스냅샷·메타·연도) 동일하면 미기록 — lastUpdated 만 바뀐 파일을 매 실행 커밋하지 않기 위함.
-  /* ★신선도 판정 — 사이트 trend.ts 의 changedBetween 과 **같은 규칙**이어야 한다.
-     한쪽에만 있는 필드는 건너뛴다: '없는 것' 은 '달라진 것' 이 아니다.
-     이 규칙이 없으면 스냅샷에 필드가 하나 늘어나는 날 전 지역이 "방금 변동" 이 된다
-     (2026-08-23 에 selected·selectedRemaining 을 넣으며 실제로 156/161 이 그렇게 될 뻔했다). */
-  const SIG_FIELDS = ['total', 'remaining', 'registered', 'delivered', 'selected', 'selectedRemaining'];
-  const latestCar = (snaps, code) => {
-    const days = Object.keys(snaps || {}).sort();
-    for (let i = days.length - 1; i >= 0; i--) {
-      const car = snaps[days[i]]?.[code]?.['전기승용'];
-      if (car) return car;
-    }
-    return null;
-  };
-  const carChanged = (a, b) => {
-    if (!a || !b) return false;          /* 비교 상대가 없으면 단언하지 않는다 */
-    for (const f of SIG_FIELDS) {
-      /* ★null 도 보류 — 스냅샷 writer 가 `?? null` 로 쓴다. 수집 일부 실패로 null 이 되면
-         실패한 날과 복구된 날 두 번 전 지역이 "방금 변동" 이 된다(샌드박스 재현됨). */
-    if (a[f] === undefined || b[f] === undefined || a[f] === null || b[f] === null) continue;
-      if (JSON.stringify(a[f]) !== JSON.stringify(b[f])) return true;
-    }
-    return false;
-  };
-
   const SPLIT_DIR = 'data/quota-history';
   await fs.mkdir(SPLIT_DIR, { recursive: true });
   let written = 0;
@@ -303,35 +265,7 @@ async function saveQuotaHistory(quotaData, regions) {
       snapshots
     };
     const path = `${SPLIT_DIR}/${code}.json`;
-    try {
-      const prev = JSON.parse(await fs.readFile(path, 'utf8'));
-      prev.lastUpdated = slice.lastUpdated; // 비교에서 제외
-      /* ★lastChangedAt — 값이 **실제로 달라진 순간**. 화면의 "N일 N시간째 변동 없음" 이 쓴다.
-         ‖ 왜 '파일이 써졌는가' 로 재면 안 되나
-           날짜가 넘어가면 스냅샷 키가 하나 늘어 **값이 그대로여도 파일은 달라진다.**
-           실측: 매일 00:01 런이 160개 파일을 재기록한다(08-21·08-22·08-23 전부 160).
-           표본 4곳(서울·부산·대구·인천) 전부 직전날 값 변화 **없음**.
-           파일 기준이면 매일 자정 161곳이 일제히 "방금 변동" 이 된다.
-         ‖ 왜 quota.json 의 timestamp(ts) 로 재면 안 되나 — 2026-08-21 에 세 번 틀린 자리다
-           ts 는 '읽은 시각' 이라 값이 안 바뀌어도 캐시가 재생성되면 갱신된다
-           (함평군 실측 15:01 → 15:51). 그래서 "22시간째 변동 없음" 이 캐시 갱신만으로
-           "방금 변동" 으로 뒤집혔다. 여기서는 스크래퍼가 **값을 비교해서** 찍으므로
-           사이트 캐시가 몇 번 재생성되든 이 값은 흔들리지 않는다.
-         → 기준은 **가장 최근 관측값끼리**. 같은 날 안이면 (직전 런 ↔ 이번 런),
-           자정 직후면 (어제 마지막 ↔ 오늘 첫) 이 되어 둘 다 자연스럽다. */
-      slice.lastChangedAt = carChanged(latestCar(prev.snapshots, code), latestCar(snapshots, code))
-        ? new Date().toLocaleString('sv-SE', { timeZone: 'Asia/Seoul' }).replace(' ', 'T')
-        : (prev.lastChangedAt ?? null);
-      prev.lastChangedAt = slice.lastChangedAt;   /* ★비교에서 제외 — 아니면 매 런 전 지역 재기록 */
-      if (JSON.stringify(prev) === JSON.stringify(slice)) continue;
-    } catch (e) {
-        /* ★'파일 없음'(최초 생성)만 정상이다. 그 밖의 예외를 여기서 삼키면 continue 를 건너뛰어
-           **값이 안 바뀌었는데도 매 런 161개를 재기록**하는 상태로 조용히 퇴화한다
-           (강제 throw 재현: written 161 / lastChangedAt 0개). 그건 조용한 실패다 — 소리 내게 둔다. */
-        if (e.code !== 'ENOENT') throw e;
-      }
-    await fs.writeFile(path, JSON.stringify(slice));
-    written++;
+    if (await writeSlice(path, slice, code)) written++;
   }
   console.log(`💾 지역별 슬라이스 ${written}/${Object.keys(history.regions).length}개 갱신 (${SPLIT_DIR}/)`);
 }
@@ -417,7 +351,29 @@ async function main() {
 
     // ★새해 빈 엑셀·일부 지역만 온 새해 자료는 여기서 끝낸다 — 아래 저장(quota·이력·모델 보조금)에 닿지 않게.
     const gate = await applyYearGate(result);
-    delete result.years; delete result.emptyExcel;   // quota.json 모양을 그대로 둔다
+    /* ★이력에 붙일 해는 달력이 아니라 **자료의 해**다. 새해에 지난해 표가 다시 오면 달력의 해로는
+       지난해 추이·안내 이력이 통째로 새해 것으로 갈린다(2027-01-02 시험으로 확인). */
+    const dataYear = result.years?.length ? Math.max(...result.years) : kstYear();
+
+    // 지역별 연도 전환 — data/by-year/ 에만 더한다. 아래 기존 경로와 무관하다.
+    if (gate !== 'failed') {
+      try {
+        const saved = await saveByYear(result, regions);
+        /* 첫 공고 때 한 번만 알린다. 보류는 초록불이라 아무도 모를 수 있다. */
+        const first = gate === 'held' && saved.find((s) => s.first);
+        if (first) {
+          await fs.writeFile('data/notice-alert.json', JSON.stringify({
+            ts: new Date().toISOString(), added: first.opened, changed: 0, removed: 0,
+            text: `🆕 ${first.year}년 공고 첫 게시 ${first.opened}곳\n공고가 난 지역부터 ${first.year}년 자료를 따로 모으기 시작했습니다`,
+          }));
+        }
+      } catch (e) {
+        // 기존 경로를 갱신하는 중이면 그쪽은 계속한다. 대기·보류 중이면 이게 본업이라 빨간불로 끝낸다.
+        if (gate !== 'ok') throw e;
+        console.error(`::error title=연도별 자료 저장 실패::${e.message}`);
+      }
+    }
+    delete result.years; delete result.emptyExcel; delete result.sheets;   // quota.json 모양을 그대로 둔다
     if (gate === 'waiting' || gate === 'held') return;
 
     // ★부가 필드(quota-detail)는 quota.json 안에 넣지 않는다.
@@ -481,7 +437,7 @@ async function main() {
         // 변경 이력 — 바뀐 것만. {code, field, before, after} 라 필드가 늘어도 스키마 불변.
         const HP = 'data/quota-detail-history.json';
         const nowKst = new Date().toLocaleString('sv-SE', { timeZone: 'Asia/Seoul' }).replace(' ', 'T');
-        const year = Number(nowKst.slice(0, 4));
+        const year = dataYear;
         let hist;
         try { hist = JSON.parse(await fs.readFile(HP, 'utf8')); } catch { hist = { year, lastUpdated: '', changes: [] }; }
         if (hist.year !== year) {                       // 연도 롤오버 — quota-history 와 같은 방식
@@ -547,7 +503,7 @@ async function main() {
                   const prev = JSON.parse(await fs.readFile(dpath, 'utf8'));
                   if (Array.isArray(prev.history)) dhist = prev.history;
                 } catch { /* 최초 */ }
-                dhist = dhist.filter((h) => Number(String(h.date).slice(0, 4)) === year);   /* 해당 연도분만 */
+                dhist = dhist.filter((h) => Number(String(h.date).slice(0, 4)) >= year);   /* 해당 연도분만 */
                 dhist.unshift(...items);                                                    /* 최신이 위로 */
                 dhist = dhist.slice(0, 30);
                 await fs.writeFile(dpath, JSON.stringify({ code: dcode, lastUpdated: nowKst, history: dhist }));
@@ -877,7 +833,6 @@ async function main() {
           const codesWith = Object.keys(bySource);
           if (codesWith.length) {
             const stamp = new Date().toLocaleString('sv-SE', { timeZone: 'Asia/Seoul' }).replace(' ', 'T');
-            const yr = Number(stamp.slice(0, 4));
             await fs.mkdir('data/detail-history', { recursive: true });
             for (const dcode of codesWith) {
               const dpath = `data/detail-history/${dcode}.json`;
@@ -886,7 +841,7 @@ async function main() {
                 const prev = JSON.parse(await fs.readFile(dpath, 'utf8'));
                 if (Array.isArray(prev.history)) dhist = prev.history;
               } catch { /* 최초 */ }
-              dhist = dhist.filter((h) => Number(String(h.date).slice(0, 4)) === yr);
+              dhist = dhist.filter((h) => Number(String(h.date).slice(0, 4)) >= dataYear);
               dhist.unshift(...bySource[dcode].map((field) => ({ date: stamp, field, before: '', after: '' })));
               dhist = dhist.slice(0, 30);
               await fs.writeFile(dpath, JSON.stringify({ code: dcode, lastUpdated: stamp, history: dhist }));
@@ -935,7 +890,6 @@ async function main() {
         // 키 = "parentName(sido)\tlocalName" — regionNotes 키와 동일하게 맞춰 동명 지역 분리
         const pairToCode = {};
         for (const r of regions) pairToCode[`${r.parentName || ''}\t${r.localName}`] = r.code;
-        const curYear = new Date(outputData.timestamp).getFullYear();
         const notes = regionNotes(outputData);
         await fs.mkdir('data/note-history', { recursive: true });
         let changed = 0;
@@ -952,18 +906,8 @@ async function main() {
           } catch { /* 최초 → 시드 */ }
           // 해당 년도분만 보관 (이전 년도 정리)
           const prevLen = history.length;
-          history = history.filter(h => new Date(h.date).getFullYear() === curYear);
+          history = history.filter(h => new Date(h.date).getFullYear() >= dataYear);
           const last = history.length ? history[0].note : null;
-          /* ★표기만 다른 것은 변경이 아니다.
-             2026-08-17 00:03 에 133곳이 일괄 기록됐는데 전부 `&#xa;` 같은 **HTML 엔티티가 삽입된 것**
-             뿐이고 글자는 동일했다(원본이 줄바꿈을 이스케이프하기 시작). 이걸 변경으로 세면 화면이
-             실제보다 **젊게** 말한다 — "6일째 변동 없음" 인데 진짜 마지막 변경은 4~8일 전(실측 18곳).
-             ★공백 정규화만으로는 안 잡힌다. `&#xa;` 는 공백이 아니라 문자열이라 엔티티를 먼저 지워야 한다
-               (그래서 처음 검사에서 0건이 나왔다). */
-          const sameText = (a, b) => {
-            const nz = (x) => String(x || '').replace(/&#x?[0-9a-fA-F]+;/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, '').trim();
-            return nz(a) === nz(b);
-          };
           let write = false;
           if (note !== last && !sameText(note, last)) {
             history.unshift({ date: outputData.timestamp, note });
@@ -991,7 +935,7 @@ async function main() {
     if (result.success && result.quotaData.length > 0) {
       console.log('');
       console.log('📊 ===== 히스토리 스냅샷 저장 =====');
-      await saveQuotaHistory(result.quotaData, regions);
+      await saveQuotaHistory(result.quotaData, regions, dataYear);
     }
 
     const elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
