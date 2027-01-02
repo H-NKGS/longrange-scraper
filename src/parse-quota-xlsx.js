@@ -107,7 +107,11 @@ function readSheets(buf) {
  * @returns {Array} 기존 quotaData 와 같은 모양의 행 배열
  */
 function parseQuotaXlsx(buf) {
-  const sheets = readSheets(buf);
+  return parseQuotaSheets(readSheets(buf));
+}
+
+/** 이미 읽은 시트에서 뽑는다 — by-year.js 가 한 해의 행만 걸러 넘긴다. */
+function parseQuotaSheets(sheets) {
   const summary = sheets['요약'];
   const detail = sheets['상세_대수정보'];
   if (!summary || !summary.length) throw new Error("Excel 에 '요약' 시트가 없습니다");
@@ -172,4 +176,4 @@ function parseQuotaXlsx(buf) {
   return rows;
 }
 
-module.exports = { parseQuotaXlsx, readSheets };
+module.exports = { parseQuotaXlsx, parseQuotaSheets, readSheets };

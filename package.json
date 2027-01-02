@@ -5,7 +5,7 @@
   "main": "src/scraper.js",
   "scripts": {
     "scrape": "node src/scraper.js",
-    "test": "node test/changed-codes.test.js && node test/notice-links.test.js && node test/cron-worker-version.test.js && node test/year-gate.test.js && node test/archive-2026.test.js"
+    "test": "node test/changed-codes.test.js && node test/notice-links.test.js && node test/cron-worker-version.test.js && node test/year-gate.test.js && node test/archive-2026.test.js && node test/by-year.test.js && node test/by-year-2026.test.js"
   },
   "dependencies": {
     "adm-zip": "^0.6.0",

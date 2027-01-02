@@ -10,6 +10,8 @@
  * ★규칙 — 쓰는 해는 data/years.json 의 currentYear 하나로 정한다(vw-k.com 도 이 값을 읽는다).
  *   엑셀의 해(관리번호 앞자리)가 그보다 뒤면 지역이 몇 곳이든 **보류**한다. 자동으로 넘어가지 않는다.
  *   언제 넘어갈지는 사람이 정하고, 정해지면 currentYear 를 바꾼다.
+ *   ★여기서 막는 것은 **기존 경로**(data/quota.json 등)뿐이다. 공고가 난 지역의 새해 자료는
+ *     by-year.js 가 data/by-year/<연도>/ 에 따로 쌓는다(2027-01-02, 약속은 BY-YEAR-DATA.md).
  */
 const fs = require('fs').promises;
 
@@ -93,13 +95,6 @@ async function applyYearGate(result, now = new Date()) {
   }
   await fs.writeFile(HELD_FILE, JSON.stringify({ timestamp: status.checkedAt, year: dataYear, quotaData: rows }));
   console.log(`::notice title=${dataYear}년 자료 보류::공고가 난 지역 ${status.newOpenRegions}곳(지금 자료는 ${status.keptOpenRegions}곳) — ${activeYear}년 전국 자료를 유지한다`);
-  /* 첫 게시 때 한 번만 알린다 — 전환 시점은 사람이 정해야 하는데, 보류는 초록불이라 아무도 모를 수 있다. */
-  if (status.newOpenRegions > 0 && !(prev?.newOpenRegions > 0)) {
-    await fs.writeFile('data/notice-alert.json', JSON.stringify({
-      ts: status.checkedAt, added: status.newOpenRegions, changed: 0, removed: 0,
-      text: `🆕 ${dataYear}년 공고 첫 게시 ${status.newOpenRegions}곳\n사이트는 ${activeYear}년 전국 자료 유지 중 — 전환 시점 결정 필요`,
-    }));
-  }
   return state;
 }
 

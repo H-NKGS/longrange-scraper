@@ -323,5 +323,5 @@ function auxChangedSources(baseline, fingerprint, opts = {}) {
   return { bySource, dropped };
 }
 
-module.exports = { regionSignatures, computeChangedCodes, auxChangedCodes, auxFingerprint, buildKeyToCode,
+module.exports = { DETAIL_FIELDS, regionSignatures, computeChangedCodes, auxChangedCodes, auxFingerprint, buildKeyToCode,
   countUnmatched, buildCodeToName, mergePending, finalizeCodes, auxChangedSources };
